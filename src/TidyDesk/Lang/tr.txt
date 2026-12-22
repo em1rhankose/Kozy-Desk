@@ -1,0 +1,216 @@
+# Kozy Desk — Türkçe
+_Name=Türkçe
+_Culture=tr-TR
+_DateFormat=d MMMM HH:mm
+
+ArchiveFolder=Masaüstü Arşivi
+
+# --- Görev çubuğu menüsü
+TaskHide=Simgeleri gizle
+TaskHideHint=Masaüstündeki simgeleri gizler (Ayarlar'daki seçime göre)
+TaskShow=Simgeleri göster
+TaskShowHint=Gizlenen simgeleri geri getirir
+TaskTidy=Masaüstünü topla
+TaskTidyHint=Dağınık dosyaları türlerine göre arşiv klasörüne taşır
+TaskTidyAll=Her yeri şimdi topla
+TaskTidyAllHint=Masaüstünü, İndirilenler'i ve eklediğin klasörleri tek seferde toplar
+TaskUndo=Son toplamayı geri al
+TaskUndoHint=En son toplamada taşınan dosyaları eski yerlerine koyar
+TaskSettings=Ayarlar
+TaskSettingsHint=Neyin gizlenip neyin toplanacağını seç
+TaskRecover=Düzenimi kurtar
+TaskRecoverHint=Simgeler karıştıysa son düzgün düzeni geri getirir
+LayoutTaskHint=“{0}” düzenine geç
+
+# --- Mesajlar
+LayoutNotFound=Bu düzen artık yok. Ayarlar → Düzenler bölümünden kontrol edebilirsin.
+NothingToRecover=Geri getirilecek farklı bir düzen yok, simgelerin zaten son kaydedilen yerlerinde.
+NothingToUndo=Geri alınacak bir toplama yok.
+SomeFailed={0} öğe taşınamadı (açık ya da kullanımda olabilir):
+UndoGone={0} öğe artık arşivde değil (silinmiş ya da başka yere taşınmış olabilir), geri getirilemedi:
+UndoDriveMissing={0} öğe şu an takılı olmayan bir sürücüde. Sürücüyü takınca Geri al'a yeniden bas:
+Busy=Kozy Desk başka bir işi bitirmeyi bekliyor. Biraz sonra yeniden dene.
+Error=Bir hata oluştu:
+
+# --- Ayarlar penceresi
+SettingsTitle=Kozy Desk Ayarları
+SettingsSubtitle=Masaüstünü istediğin gibi sadeleştir
+TabHide=Gizleme
+TabTidy=Toplama
+TabRules=Kurallar
+TabLayouts=Düzenler
+
+# --- Görünüm ve dil
+AppearanceHeader=Görünüm
+ThemeLight=Aydınlık
+ThemeDark=Karanlık
+LanguageHeader=Dil
+LanguageSystem=Sistem dili
+
+# --- Kurallar sekmesi
+RulesHeader=Toplama kuralları
+RulesHint=Toplarken (elle ya da otomatik) önce bu kurallara bakılır: uyan dosyalar tür klasörüne değil, senin seçtiğin klasöre gider. Üstteki kural önce gelir.
+NewRule=Yeni kural
+EditRule=Kuralı düzenle
+RuleNameLabel=Adında geçenler
+RuleNamePlaceholder=ör. fatura, makbuz
+RuleExtLabel=Uzantılar
+RuleExtPlaceholder=ör. pdf, psd
+RuleConditionHint=Birini ya da ikisini doldur. Virgülle birden fazla yazabilirsin. Büyük/küçük harf ve Türkçe karakter farkı önemsenmez.
+RuleTargetLabel=Nereye
+RuleTargetPlaceholder=Klasör adı, ör. Faturalar
+PickFolder=Klasör seç
+RuleTargetHint=Yalnızca bir ad yazarsan klasör arşivin içinde açılır (Masaüstü Arşivi\Faturalar, İndirilenler\Faturalar). “Klasör seç” ile bilgisayardaki herhangi bir klasörü seçebilirsin.
+RuleScopeLabel=Nerede
+ScopeDesktop=Masaüstü
+ScopeDownloads=İndirilenler
+AddRule=Kuralı ekle
+SaveRule=Değişikliği uygula
+Edit=Düzenle
+MoveUp=Yukarı taşı
+NoRules=Henüz kural yok. Örneğin adında “fatura” geçen dosyaları Faturalar klasörüne, .psd dosyalarını Tasarımlar'a gönderebilirsin.
+RulesSaveNote=Kurallar alttaki Kaydet ile kaydedilir.
+RuleNeedsCondition=Adında geçenler ya da uzantılar alanından en az birini doldur.
+RuleNeedsTarget=Dosyaların nereye gideceğini yaz ya da bir klasör seç.
+RuleOr=\sya da\s
+Quote=“{0}”
+RuleTitleBoth=Adında {0} geçen {1} dosyaları
+RuleTitleWords=Adında {0} geçen dosyalar
+RuleTitleExts={0} dosyaları
+RuleTargetFolder={0} klasörü
+RuleMatchesNone=Şu an bu kurala uyan dosya yok.
+RuleMatches=Şu an {0} dosya bu kurala uyuyor.
+Everywhere=Her yerde
+RemovedFolder=(kaldırılmış klasör)
+
+# --- Gizleme sekmesi
+HideHeader=Görev çubuğundaki düğmeye tıkladığında
+ModeAllTitle=Tüm simgeleri gizle
+ModeAllHint=Masaüstü tamamen boşalır.
+ModeSelectedTitle=Sadece seçtiklerimi gizle
+ModeSelectedHint=Seçtiğin öğeler gizlenir, diğerleri yerinde kalır.
+SearchPlaceholder=Masaüstünde ara
+SelectAll=Tümünü seç
+ClearSelection=Temizle
+SelectedCount={1} öğeden {0} tanesi seçili
+EmptyDesktop=Burada gösterilecek bir öğe yok.
+HiddenNow=Şu an gizli
+ShowHiddenWarning=Windows gizli dosyaları gösterecek şekilde ayarlanmış, bu yüzden seçtiğin öğeler soluk görünmeye devam eder. Dosya Gezgini'nde Görünüm → Göster → Gizli öğeler seçeneğini kapatabilirsin.
+HideSafeNote=Dosyaların silinmez ya da taşınmaz, yalnızca görünmez olur.
+
+# --- Toplama sekmesi
+TidyHeader=Hangi dosya türleri taşınsın?
+TidyHint=Seçili olmayan türler yerinde kalır. Kendi kuralların bunlardan önce çalışır.
+MoreOptions=Diğer seçenekler
+TidyFoldersTitle=Klasörleri de topla
+TidyFoldersHint=Klasörler de “Klasörler” bölümüne taşınır (ör. İndirilenler'de açılmış zip klasörleri).
+TidyShortcutsTitle=Kısayolları da topla
+TidyShortcutsHint=Uygulama ve web sitesi kısayolları da arşive taşınır.
+TidyNow=Şimdi topla
+LastTidy=Son toplama: {1} · {0} öğe
+NoTidyYet=Geri alınacak toplama yok.
+UndoButton=Geri al
+OpenArchiveLink=Arşivi aç
+OpenDownloadsLink=Klasörü aç
+
+# --- Konumlar ve otomatik toplama
+LocationsHeader=Nereler toplansın?
+LocationsHint=Bir kez ayarla, gerisini Kozy Desk halletsin. Masaüstündekiler “Masaüstü Arşivi”ne, diğer klasörlerdekiler kendi içlerindeki tür klasörlerine taşınır. Her toplama geri alınabilir.
+LocationCountNone=Şu an toplanacak bir şey yok
+LocationCount=Şu an {0} öğe toplanacak
+ConfirmTidy=Onayla ve topla
+PreviewHeader=Neler nereye gidecek?
+AndMore=… ve {0} öğe daha
+AddFolder=Klasör ekle
+AddAnyway=Yine de ekle
+RemoveFolder=Kaldır
+FolderMissing=Klasör bulunamadı: {0}
+FolderInvalid=Bu klasöre ulaşılamıyor.
+FolderNoAccess=Bu klasörün içine bakma iznim yok.
+FolderIsDriveRoot=Bir sürücünün tamamı (ör. C:\ ya da D:\) eklenemez. İçinden bir klasör seç.
+FolderAlreadyAdded=Bu klasör zaten listede.
+FolderOverlaps=Bu klasör “{0}” ile iç içe. İç içe klasörler birbirinin tür klasörlerini karıştırır, bu yüzden eklenemez.
+FolderIsSystem=Bu bir Windows ya da program klasörü. Buradaki dosyaları taşımak bilgisayarını bozabilir, bu yüzden eklenemez.
+FolderWarnPrefix=“{0}” klasörü:
+FolderLooksLikeProject=Bir yazılım ya da oyun projesine benziyor. Dosyalarını taşımak projeyi bozabilir.
+FolderLooksLikeProgram=Kurulu bir programa benziyor (.exe ve .dll dosyaları var). Dosyalarını taşımak programı bozabilir.
+
+AutoOff=Kapalı
+AutoEveryDays=Belirli aralıklarla
+AutoAtLogon=Bilgisayar açılınca
+AutoDaysPrefix=
+AutoDaysAt=günde bir, saat
+AutoAgePrefix=Yalnızca
+AutoAgeSuffix=günden eski dosyalar
+Change=Değiştir
+Done=Tamam
+ScheduleHint=Bilgisayar o saatte kapalıysa açılınca toplanır. 0 gün yazarsan yaş sınırı olmaz (son 10 dakikada değişenlere yine dokunulmaz). Kaydet'e basınca geçerli olur.
+ScheduleBadDays=Gün sayısı 1 ile {0} arasında olmalı.
+ScheduleBadTime=Saati 18:00 gibi yaz.
+ScheduleBadAge=Yaş sınırı 0 ile {0} gün arasında olmalı.
+ScheduleOff=Otomatik toplama kapalı
+ScheduleAge={0} günden eski dosyalar
+ScheduleDaily=Her gün {0}
+ScheduleWeekly=Haftada bir {0}
+ScheduleEveryDays={0} günde bir {1}
+AutoFailed=Son otomatik toplamada ({1}) {0} öğe taşınamadı
+SentenceEnd=.
+ScheduleFailed=Otomatik toplama Windows'a kaydedilemedi:
+AutoNotifyOption=Otomatik toplamadan sonra bildirim göster
+AutoNotifyOptionHint=Bildirime tıklayınca o toplama geri alınır.
+AutoNotifyTitle=Kozy Desk topladı
+AutoNotifyText={1}: {0} öğe tür klasörlerine taşındı. Geri almak için tıkla.
+TaskDescription=Kozy Desk otomatik toplama. Kozy Desk ayarlarından kapatılabilir.
+
+# --- Düzenler sekmesi
+LayoutsHeader=Masaüstü düzenleri
+LayoutsHint=Simgelerin şu anki yerini ve “Sadece seçtiklerimi gizle” ile gizlediklerini bir adla kaydeder; dosyaların kendisi kaydedilmez. Düzene dönmek için yanındaki Uygula'ya bas ya da görev çubuğundaki Kozy Desk'e sağ tıklayıp düzenin adını seç.
+LayoutNamePlaceholder=Düzen adı, ör. Okul, Oyun, Sunum
+SaveLayout=Şu anki düzeni kaydet
+DefaultLayoutName=Düzen {0}
+Apply=Uygula
+UpdateLayout=Güncelle
+UpdateLayoutHint=Bu düzeni masaüstünün şu anki haliyle değiştirir
+Delete=Sil
+ConfirmDelete=Emin misin?
+NoLayouts=Henüz kayıtlı düzen yok. Masaüstünü istediğin gibi düzenle, sonra bir isim verip kaydet.
+LayoutIcons={0} simge
+LayoutHidden={0} gizli
+AutoHeader=Otomatik yedekler
+AutoHint=Kozy Desk her çalıştığında simgelerin yerini saklar. Simgeler karışırsa (ör. projeksiyona bağlandıktan sonra) görev çubuğu menüsündeki “Düzenimi kurtar” ile ya da buradan geri getirebilirsin.
+NoAutos=Henüz yedek yok.
+RestoreBackup=Geri getir
+Today=Bugün {0}
+Yesterday=Dün {0}
+
+# --- Ortak
+Save=Kaydet
+Cancel=İptal
+Folder=Klasör
+Shortcut=Kısayol
+SystemIcon=Sistem simgesi
+SystemIconsNote=Geri Dönüşüm Kutusu ve Bu Bilgisayar gibi sistem simgelerini Windows ayarlarından gizleyebilirsin:
+SystemIconsLink=Windows ayarlarını aç
+
+# --- Tür klasörlerinin adları (diskteki gerçek klasör adları)
+Category.images=Resimler
+Category.documents=Belgeler
+Category.videos=Videolar
+Category.music=Müzik
+Category.archives=Sıkıştırılmış
+Category.installers=Kurulum Dosyaları
+Category.code=Kod
+Category.folders=Klasörler
+Category.other=Diğer
+
+# --- Pro
+BuyPro=Pro'ya geç
+ProOwned=Kozy Desk Pro etkin
+ProTitle=Bu bir Pro özelliği
+ProTidyText=Masaüstün, İndirilenler ve seçtiğin klasörler tek tıkla türlerine göre toparlanır; istersen belirlediğin saatte kendiliğinden. Her toplama geri alınabilir.
+ProTidyCount=Masaüstünde şu an {0} dağınık dosya var.
+ProRulesText=Kendi kurallarını yaz: adında “fatura” geçenler Faturalar'a, .psd dosyaları Tasarımlar'a. Toplama bu kurallara göre yapılır.
+ProLayoutsText=Simgelerinin yerini bir adla kaydet, görev çubuğu menüsünden tek tıkla geri dön. Aşağıdaki otomatik yedekler ücretsizdir.
+ProSelectiveText=Tek tık bütün simgeler yerine yalnızca seçtiğin öğeleri gizler; diğerleri yerinde kalır.
+BuyOnlyInStore=Satın alma, Kozy Desk Microsoft Store'dan kurulduğunda çalışır.
+BuyFailed=Microsoft Store'a ulaşılamadı. İnternet bağlantını kontrol edip tekrar dene.

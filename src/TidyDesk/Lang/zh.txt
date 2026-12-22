@@ -1,0 +1,216 @@
+# Kozy Desk — 简体中文
+_Name=简体中文
+_Culture=zh-CN
+_DateFormat=M月d日 HH:mm
+
+ArchiveFolder=桌面归档
+
+# --- 任务栏菜单
+TaskHide=隐藏图标
+TaskHideHint=隐藏桌面上的图标（按设置中的选择）
+TaskShow=显示图标
+TaskShowHint=重新显示隐藏的图标
+TaskTidy=整理桌面
+TaskTidyHint=将零散的文件按类型移入归档文件夹
+TaskTidyAll=立即全部整理
+TaskTidyAllHint=一次性整理桌面、下载文件夹和你添加的文件夹
+TaskUndo=撤销上次整理
+TaskUndoHint=将上次整理时移动的文件放回原处
+TaskSettings=设置
+TaskSettingsHint=选择要隐藏和要整理的内容
+TaskRecover=恢复我的布局
+TaskRecoverHint=恢复上一次正常的图标排列
+LayoutTaskHint=切换到“{0}”布局
+
+# --- 消息
+LayoutNotFound=此布局已不存在。请在“设置 → 布局”中查看。
+NothingToRecover=没有可恢复的其他布局，你的图标已在上次保存的位置。
+NothingToUndo=没有可撤销的整理。
+SomeFailed={0} 个项目无法移动（可能已打开或正在使用）：
+UndoGone={0} 个项目已不在存档中（可能已被删除或移动），无法恢复：
+UndoDriveMissing={0} 个项目位于未连接的驱动器上。请连接该驱动器后再次点击“撤销”：
+Busy=Kozy Desk 正在等待另一项任务完成。请稍后重试。
+Error=出现错误：
+
+# --- 设置窗口
+SettingsTitle=Kozy Desk 设置
+SettingsSubtitle=按你的方式让桌面保持清爽
+TabHide=隐藏
+TabTidy=整理
+TabRules=规则
+TabLayouts=布局
+
+# --- 外观和语言
+AppearanceHeader=外观
+ThemeLight=浅色
+ThemeDark=深色
+LanguageHeader=语言
+LanguageSystem=系统语言
+
+# --- 规则选项卡
+RulesHeader=整理规则
+RulesHint=整理时（手动或自动）会先检查这些规则：符合的文件会移入你选择的文件夹，而不是类型文件夹。排在上面的规则优先。
+NewRule=新建规则
+EditRule=编辑规则
+RuleNameLabel=名称包含
+RuleNamePlaceholder=例如：发票, 收据
+RuleExtLabel=扩展名
+RuleExtPlaceholder=例如：pdf, psd
+RuleConditionHint=填写其中一项或两项。多个条目用逗号分隔。不区分大小写和重音符号。
+RuleTargetLabel=移动到
+RuleTargetPlaceholder=文件夹名称，例如：发票
+PickFolder=选择文件夹
+RuleTargetHint=只填写名称时，文件夹会建在归档内（桌面归档\发票、下载\发票）。使用“选择文件夹”可以选择电脑上的任意文件夹。
+RuleScopeLabel=位置
+ScopeDesktop=桌面
+ScopeDownloads=下载
+AddRule=添加规则
+SaveRule=应用更改
+Edit=编辑
+MoveUp=上移
+NoRules=还没有规则。例如，可以将名称中含有“发票”的文件发送到“发票”文件夹，或将 .psd 文件发送到“设计”文件夹。
+RulesSaveNote=规则会在点击下方“保存”时保存。
+RuleNeedsCondition=请填写“名称包含”或“扩展名”。
+RuleNeedsTarget=请输入文件夹名称或选择一个文件夹。
+RuleOr=或
+Quote=“{0}”
+RuleTitleBoth=名称包含 {0} 的 {1} 文件
+RuleTitleWords=名称包含 {0} 的文件
+RuleTitleExts={0} 文件
+RuleTargetFolder=“{0}”文件夹
+RuleMatchesNone=目前没有符合此规则的文件。
+RuleMatches=目前有 {0} 个文件符合此规则。
+Everywhere=所有位置
+RemovedFolder=（已移除的文件夹）
+
+# --- 隐藏选项卡
+HideHeader=点击任务栏按钮时
+ModeAllTitle=隐藏所有图标
+ModeAllHint=桌面变得完全干净。
+ModeSelectedTitle=只隐藏我选择的项目
+ModeSelectedHint=选中的项目会消失，其他项目保持不变。
+SearchPlaceholder=搜索桌面
+SelectAll=全选
+ClearSelection=清除
+SelectedCount=已选择 {0} 项，共 {1} 项
+EmptyDesktop=这里没有可显示的内容。
+HiddenNow=当前已隐藏
+ShowHiddenWarning=Windows 已设置为显示隐藏文件，因此所选项目仍会以半透明方式显示。可以在文件资源管理器中关闭“查看 → 显示 → 隐藏的项目”。
+HideSafeNote=不会删除或移动任何文件，只是让它们不可见。
+
+# --- 整理选项卡
+TidyHeader=要移动哪些文件类型？
+TidyHint=未选中的类型保持原位。自定义规则会先于这些类型执行。
+MoreOptions=更多选项
+TidyFoldersTitle=同时整理文件夹
+TidyFoldersHint=文件夹也会移入“文件夹”分类（例如“下载”中解压出来的文件夹）。
+TidyShortcutsTitle=同时整理快捷方式
+TidyShortcutsHint=应用和网站的快捷方式也会移入归档。
+TidyNow=立即整理
+LastTidy=上次整理：{1} · {0} 个项目
+NoTidyYet=没有可撤销的整理。
+UndoButton=撤销
+OpenArchiveLink=打开归档
+OpenDownloadsLink=打开文件夹
+
+# --- 位置和自动整理
+LocationsHeader=要整理哪些位置？
+LocationsHint=设置一次，其余交给 Kozy Desk。桌面上的文件会移入“桌面归档”，其他文件夹中的文件会移入其内部的类型文件夹。每次整理都可以撤销。
+LocationCountNone=目前没有需要整理的内容
+LocationCount=目前有 {0} 个项目待整理
+ConfirmTidy=确认并整理
+PreviewHeader=文件将移到哪里
+AndMore=…… 以及另外 {0} 项
+AddFolder=添加文件夹
+AddAnyway=仍然添加
+RemoveFolder=移除
+FolderMissing=找不到文件夹：{0}
+FolderInvalid=无法访问此文件夹。
+FolderNoAccess=我没有查看此文件夹内容的权限。
+FolderIsDriveRoot=不能添加整个驱动器（如 C:\ 或 D:\）。请选择其中的某个文件夹。
+FolderAlreadyAdded=此文件夹已在列表中。
+FolderOverlaps=此文件夹与“{0}”相互嵌套。嵌套的文件夹会混淆彼此的类型文件夹，因此无法添加。
+FolderIsSystem=这是 Windows 或程序文件夹。移动其中的文件可能会损坏你的电脑，因此无法添加。
+FolderWarnPrefix=“{0}”文件夹：
+FolderLooksLikeProject=看起来像是软件或游戏项目。移动其中的文件可能会损坏该项目。
+FolderLooksLikeProgram=看起来像是已安装的程序（含有 .exe 和 .dll 文件）。移动其中的文件可能会损坏该程序。
+
+AutoOff=关闭
+AutoEveryDays=定期整理
+AutoAtLogon=登录时
+AutoDaysPrefix=每
+AutoDaysAt=天一次，时间
+AutoAgePrefix=仅限超过
+AutoAgeSuffix=天的文件
+Change=更改
+Done=完成
+ScheduleHint=如果电脑在该时间处于关机状态，会在下次开机后整理。填 0 天表示没有时间限制（最近 10 分钟内修改过的文件仍不会被移动）。点击“保存”后生效。
+ScheduleBadDays=天数必须在 1 到 {0} 之间。
+ScheduleBadTime=请按 18:00 的格式填写时间。
+ScheduleBadAge=天数限制必须在 0 到 {0} 之间。
+ScheduleOff=自动整理已关闭
+ScheduleAge=超过 {0} 天的文件
+ScheduleDaily=每天 {0}
+ScheduleWeekly=每周一次 {0}
+ScheduleEveryDays=每 {0} 天一次 {1}
+AutoFailed=上次自动整理（{1}）时有 {0} 个项目无法移动
+SentenceEnd=。
+ScheduleFailed=无法在 Windows 中注册自动整理：
+AutoNotifyOption=自动整理后显示通知
+AutoNotifyOptionHint=点击通知即可撤销该次整理。
+AutoNotifyTitle=Kozy Desk 已完成整理
+AutoNotifyText={1}：{0} 个项目已移入类型文件夹。点击可撤销。
+TaskDescription=Kozy Desk 自动整理。可在 Kozy Desk 设置中关闭。
+
+# --- 布局选项卡
+LayoutsHeader=桌面布局
+LayoutsHint=以一个名称保存图标当前的位置，以及你用“只隐藏我选择的项目”隐藏的内容；不会保存文件本身。要切换回某个布局，请点击旁边的“应用”，或在任务栏上右键点击 Kozy Desk 并选择布局名称。
+LayoutNamePlaceholder=布局名称，例如：工作、游戏、演示
+SaveLayout=保存当前布局
+DefaultLayoutName=布局 {0}
+Apply=应用
+UpdateLayout=更新
+UpdateLayoutHint=用桌面的当前状态替换此布局
+Delete=删除
+ConfirmDelete=确定吗？
+NoLayouts=还没有保存的布局。先按喜好排列桌面，再起个名字保存即可。
+LayoutIcons={0} 个图标
+LayoutHidden={0} 个已隐藏
+AutoHeader=自动备份
+AutoHint=Kozy Desk 每次运行时都会记住图标的位置。如果图标被打乱（例如连接投影仪之后），可以通过任务栏菜单中的“恢复我的布局”或在这里恢复。
+NoAutos=还没有备份。
+RestoreBackup=恢复
+Today=今天 {0}
+Yesterday=昨天 {0}
+
+# --- 通用
+Save=保存
+Cancel=取消
+Folder=文件夹
+Shortcut=快捷方式
+SystemIcon=系统图标
+SystemIconsNote=回收站、此电脑等系统图标可以在 Windows 设置中隐藏：
+SystemIconsLink=打开 Windows 设置
+
+# --- 类型文件夹名称
+Category.images=图片
+Category.documents=文档
+Category.videos=视频
+Category.music=音乐
+Category.archives=压缩文件
+Category.installers=安装程序
+Category.code=代码
+Category.folders=文件夹
+Category.other=其他
+
+# --- Pro
+BuyPro=升级到 Pro
+ProOwned=Kozy Desk Pro 已激活
+ProTitle=这是 Pro 功能
+ProTidyText=一键按类型整理桌面、“下载”和你选择的文件夹，也可以在设定的时间自动整理。每次整理都可以撤销。
+ProTidyCount=你的桌面上现在有 {0} 个零散文件。
+ProRulesText=编写自己的规则：名称中含“发票”的文件放入“发票”，.psd 文件放入“设计”。整理会按你的规则进行。
+ProLayoutsText=给图标的位置起个名字保存下来，在任务栏菜单中一键恢复。下面的自动备份是免费的。
+ProSelectiveText=一键只隐藏你选择的项目，而不是所有图标；其余图标保持原位。
+BuyOnlyInStore=从 Microsoft Store 安装 Kozy Desk 后才能购买。
+BuyFailed=无法连接到 Microsoft Store。请检查网络连接后重试。

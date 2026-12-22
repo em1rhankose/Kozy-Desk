@@ -1,0 +1,56 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <!-- .NET Framework 4.8 Windows 10/11 ile birlikte gelir: kullanıcının hiçbir şey kurması gerekmez. -->
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <!-- Ayarlar penceresi ve görev çubuğu menüsü (Jump List) için WPF.
+         WPF yalnızca bu ikisi gerektiğinde yüklenir; tek tık hızlı kalır. -->
+    <UseWPF>true</UseWPF>
+    <RootNamespace>TidyDesk</RootNamespace>
+    <AssemblyName>KozyDesk</AssemblyName>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+    <Version>3.0.0</Version>
+    <Product>Kozy Desk</Product>
+    <AssemblyTitle>Kozy Desk</AssemblyTitle>
+    <Company>Kozy Labs</Company>
+    <Description>Masaüstü simgelerini tek tıkla gizle, dağınıklığı topla.</Description>
+    <Copyright>Copyright (c) 2026 Kozy Labs. Licensed under GPL-3.0.</Copyright>
+    <DebugType>none</DebugType>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Resource Include="..\..\assets\icon.png" Link="icon.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Arayüz metinleri: her dil için bir dosya, exe'nin içine gömülür. -->
+    <EmbeddedResource Include="Lang\*.txt" LogicalName="TidyDesk.Lang.%(Filename).txt" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="TidyDesk.Tests" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Store lisansı ve satın alma (Windows.Services.Store). Yalnızca derleme zamanı başvurusu;
+         exe'nin yanına dosya eklemez, çalışırken Windows'un kendi WinRT bileşenleri kullanılır. -->
+    <PackageReference Include="Microsoft.Windows.SDK.Contracts" Version="10.0.22621.3233" />
+  </ItemGroup>
+
+  <!-- Store derlemesi: dotnet build -p:StoreBuild=true. Paket dışında çalışırsa ücretsiz sürüm olur. -->
+  <PropertyGroup Condition="'$(StoreBuild)' == 'true'">
+    <DefineConstants>$(DefineConstants);STORE</DefineConstants>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Yalnızca otomatik toplama bildirimi için (NotifyIcon). -->
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Drawing" />
+  </ItemGroup>
+</Project>

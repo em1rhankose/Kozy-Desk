@@ -1,0 +1,230 @@
+# Kozy Desk — Français
+_Name=Français
+_Culture=fr-FR
+_DateFormat=d MMM HH:mm
+
+ArchiveFolder=Archives du Bureau
+
+# --- Menu de la barre des tâches
+TaskHide=Masquer les icônes
+TaskHideHint=Masque les icônes du Bureau (selon vos paramètres)
+TaskShow=Afficher les icônes
+TaskShowHint=Réaffiche les icônes masquées
+TaskTidy=Ranger le Bureau
+TaskTidyHint=Déplace les fichiers en vrac dans un dossier d'archives classé par type
+TaskTidyAll=Tout ranger maintenant
+TaskTidyAllHint=Range le Bureau, les Téléchargements et vos dossiers ajoutés en une seule fois
+TaskUndo=Annuler le dernier rangement
+TaskUndoHint=Remet à leur place les fichiers déplacés lors du dernier rangement
+TaskSettings=Paramètres
+TaskSettingsHint=Choisissez ce qui est masqué et ce qui est rangé
+TaskRecover=Récupérer ma disposition
+TaskRecoverHint=Rétablit la dernière disposition correcte de vos icônes
+LayoutTaskHint=Passer à la disposition « {0} »
+
+# --- Messages
+LayoutNotFound=Cette disposition n'existe plus. Vérifiez dans Paramètres → Dispositions.
+NothingToRecover=Aucune autre disposition à rétablir : vos icônes sont déjà là où elles ont été enregistrées pour la dernière fois.
+NothingToUndo=Il n'y a rien à annuler.
+SomeFailed.one={0} élément n'a pas pu être déplacé (il est peut-être ouvert ou en cours d'utilisation) :
+SomeFailed={0} éléments n'ont pas pu être déplacés (ils sont peut-être ouverts ou en cours d'utilisation) :
+UndoGone.one={0} élément n'est plus dans l'archive (il a peut-être été supprimé ou déplacé) et n'a pas pu être restauré :
+UndoGone={0} éléments ne sont plus dans l'archive (ils ont peut-être été supprimés ou déplacés) et n'ont pas pu être restaurés :
+UndoDriveMissing.one={0} élément se trouve sur un lecteur non connecté. Branchez le lecteur puis cliquez de nouveau sur « Annuler » :
+UndoDriveMissing={0} éléments se trouvent sur un lecteur non connecté. Branchez le lecteur puis cliquez de nouveau sur « Annuler » :
+Busy=Kozy Desk attend la fin d'une autre tâche. Réessayez dans un instant.
+Error=Une erreur s'est produite :
+
+# --- Fenêtre des paramètres
+SettingsTitle=Paramètres de Kozy Desk
+SettingsSubtitle=Désencombrez votre Bureau à votre façon
+TabHide=Masquage
+TabTidy=Rangement
+TabRules=Règles
+TabLayouts=Dispositions
+
+# --- Apparence et langue
+AppearanceHeader=Apparence
+ThemeLight=Clair
+ThemeDark=Sombre
+LanguageHeader=Langue
+LanguageSystem=Langue du système
+
+# --- Onglet Règles
+RulesHeader=Règles de rangement
+RulesHint=Lors du rangement (manuel ou automatique), ces règles sont vérifiées en premier : les fichiers correspondants vont dans le dossier que vous avez choisi au lieu d'un dossier par type. La règle du haut passe en premier.
+NewRule=Nouvelle règle
+EditRule=Modifier la règle
+RuleNameLabel=Le nom contient
+RuleNamePlaceholder=ex. facture, reçu
+RuleExtLabel=Extensions
+RuleExtPlaceholder=ex. pdf, psd
+RuleConditionHint=Remplissez l'un des deux champs ou les deux. Séparez plusieurs valeurs par des virgules. Les majuscules et les accents ne comptent pas.
+RuleTargetLabel=Déplacer vers
+RuleTargetPlaceholder=Nom du dossier, ex. Factures
+PickFolder=Choisir un dossier
+RuleTargetHint=Un simple nom crée le dossier dans les archives (Archives du Bureau\Factures, Téléchargements\Factures). Utilisez « Choisir un dossier » pour sélectionner n'importe quel dossier de votre PC.
+RuleScopeLabel=Où
+ScopeDesktop=Bureau
+ScopeDownloads=Téléchargements
+AddRule=Ajouter la règle
+SaveRule=Appliquer la modification
+Edit=Modifier
+MoveUp=Monter
+NoRules=Aucune règle pour l'instant. Par exemple, envoyez les fichiers dont le nom contient « facture » dans Factures, ou les fichiers .psd dans Créations.
+RulesSaveNote=Les règles sont enregistrées avec le bouton Enregistrer ci-dessous.
+RuleNeedsCondition=Remplissez « Le nom contient » ou « Extensions ».
+RuleNeedsTarget=Saisissez un nom de dossier ou choisissez un dossier.
+RuleOr=\sou\s
+Quote=« {0} »
+RuleTitleBoth=Fichiers {1} dont le nom contient {0}
+RuleTitleWords=Fichiers dont le nom contient {0}
+RuleTitleExts=Fichiers {0}
+RuleTargetFolder=Dossier {0}
+RuleMatchesNone=Aucun fichier ne correspond à cette règle pour le moment.
+RuleMatches.one={0} fichier correspond à cette règle pour le moment.
+RuleMatches={0} fichiers correspondent à cette règle pour le moment.
+Everywhere=Partout
+RemovedFolder=(dossier supprimé)
+
+# --- Onglet Masquage
+HideHeader=Quand vous cliquez sur le bouton de la barre des tâches
+ModeAllTitle=Masquer toutes les icônes
+ModeAllHint=Votre Bureau devient entièrement vide.
+ModeSelectedTitle=Masquer uniquement ma sélection
+ModeSelectedHint=Les éléments choisis disparaissent, tout le reste reste en place.
+SearchPlaceholder=Rechercher sur le Bureau
+SelectAll=Tout sélectionner
+ClearSelection=Effacer
+SelectedCount.one={0} sur {1} sélectionné
+SelectedCount={0} sur {1} sélectionnés
+EmptyDesktop=Rien à afficher ici.
+HiddenNow=Masqué
+ShowHiddenWarning=Windows est configuré pour afficher les fichiers cachés : les éléments choisis resteront donc visibles en transparence. Désactivez Affichage → Afficher → Éléments masqués dans l'Explorateur de fichiers.
+HideSafeNote=Rien n'est supprimé ni déplacé. Les éléments sont seulement rendus invisibles.
+
+# --- Onglet Rangement
+TidyHeader=Quels types de fichiers faut-il déplacer ?
+TidyHint=Les types non sélectionnés restent à leur place. Vos propres règles s'appliquent avant.
+MoreOptions=Autres options
+TidyFoldersTitle=Ranger aussi les dossiers
+TidyFoldersHint=Les dossiers sont aussi déplacés dans une section « Dossiers » (ex. dossiers décompressés dans Téléchargements).
+TidyShortcutsTitle=Ranger aussi les raccourcis
+TidyShortcutsHint=Les raccourcis d'applications et de sites web sont aussi déplacés dans les archives.
+TidyNow=Ranger maintenant
+LastTidy.one=Dernier rangement : {1} · {0} élément
+LastTidy=Dernier rangement : {1} · {0} éléments
+NoTidyYet=Rien à annuler.
+UndoButton=Annuler
+OpenArchiveLink=Ouvrir les archives
+OpenDownloadsLink=Ouvrir le dossier
+
+# --- Emplacements et rangement automatique
+LocationsHeader=Que faut-il ranger ?
+LocationsHint=Réglez-le une fois et laissez Kozy Desk faire le reste. Les fichiers du Bureau vont dans les « Archives du Bureau », ceux des autres dossiers vont dans des dossiers par type à l'intérieur de ceux-ci. Chaque rangement peut être annulé.
+LocationCountNone=Rien à ranger pour le moment
+LocationCount.one={0} élément à ranger
+LocationCount={0} éléments à ranger
+ConfirmTidy=Confirmer et ranger
+PreviewHeader=Ce qui va où
+AndMore.one=… et {0} autre
+AndMore=… et {0} autres
+AddFolder=Ajouter un dossier
+AddAnyway=Ajouter quand même
+RemoveFolder=Retirer
+FolderMissing=Dossier introuvable : {0}
+FolderInvalid=Ce dossier est inaccessible.
+FolderNoAccess=Je n'ai pas l'autorisation de voir le contenu de ce dossier.
+FolderIsDriveRoot=Un lecteur entier (comme C:\ ou D:\) ne peut pas être ajouté. Choisissez un dossier à l'intérieur.
+FolderAlreadyAdded=Ce dossier est déjà dans la liste.
+FolderOverlaps=Ce dossier est imbriqué avec « {0} ». Des dossiers imbriqués mélangeraient leurs dossiers par type : il ne peut donc pas être ajouté.
+FolderIsSystem=Il s'agit d'un dossier de Windows ou d'un programme. Y déplacer des fichiers pourrait endommager votre PC : il ne peut donc pas être ajouté.
+FolderWarnPrefix=« {0} » :
+FolderLooksLikeProject=Ressemble à un projet de logiciel ou de jeu. Déplacer ses fichiers pourrait l'endommager.
+FolderLooksLikeProgram=Ressemble à un programme installé (fichiers .exe et .dll). Déplacer ses fichiers pourrait l'endommager.
+
+AutoOff=Désactivé
+AutoEveryDays=À intervalles réguliers
+AutoAtLogon=À l'ouverture de session
+AutoDaysPrefix=Tous les
+AutoDaysAt=jour(s), à
+AutoAgePrefix=Uniquement les fichiers de plus de
+AutoAgeSuffix=jour(s)
+Change=Modifier
+Done=Terminé
+ScheduleHint=Si votre PC est éteint à cette heure-là, le rangement se fera à son prochain démarrage. 0 jour signifie aucune limite d'âge (les fichiers modifiés au cours des 10 dernières minutes ne sont jamais touchés). Prend effet lorsque vous enregistrez.
+ScheduleBadDays=Le nombre de jours doit être compris entre 1 et {0}.
+ScheduleBadTime=Écrivez l'heure sous la forme 18:00.
+ScheduleBadAge=L'âge doit être compris entre 0 et {0} jours.
+ScheduleOff=Rangement automatique désactivé
+ScheduleAge.one=fichiers de plus de {0} jour
+ScheduleAge=fichiers de plus de {0} jours
+ScheduleDaily=Tous les jours à {0}
+ScheduleWeekly=Une fois par semaine à {0}
+ScheduleEveryDays=Tous les {0} jours à {1}
+AutoFailed.one={0} élément n'a pas pu être déplacé lors du dernier rangement automatique ({1})
+AutoFailed={0} éléments n'ont pas pu être déplacés lors du dernier rangement automatique ({1})
+SentenceEnd=.
+ScheduleFailed=Impossible d'enregistrer le rangement automatique auprès de Windows :
+AutoNotifyOption=M'avertir après un rangement automatique
+AutoNotifyOptionHint=Cliquez sur la notification pour annuler ce rangement.
+AutoNotifyTitle=Kozy Desk a rangé
+AutoNotifyText.one={1} : {0} élément déplacé dans les dossiers par type. Cliquez pour annuler.
+AutoNotifyText={1} : {0} éléments déplacés dans les dossiers par type. Cliquez pour annuler.
+TaskDescription=Rangement automatique de Kozy Desk. Vous pouvez le désactiver dans les paramètres de Kozy Desk.
+
+# --- Onglet Dispositions
+LayoutsHeader=Dispositions du Bureau
+LayoutsHint=Enregistre sous un nom l'emplacement actuel de vos icônes et ce que vous avez masqué avec « Masquer uniquement ma sélection » ; les fichiers eux-mêmes ne sont pas enregistrés. Pour revenir à une disposition, cliquez sur « Appliquer » à côté, ou faites un clic droit sur Kozy Desk dans la barre des tâches et choisissez son nom.
+LayoutNamePlaceholder=Nom de la disposition, ex. Travail, Jeux, Présentation
+SaveLayout=Enregistrer la disposition actuelle
+DefaultLayoutName=Disposition {0}
+Apply=Appliquer
+UpdateLayout=Mettre à jour
+UpdateLayoutHint=Remplace cette disposition par l'aspect actuel de votre Bureau
+Delete=Supprimer
+ConfirmDelete=Sûr ?
+NoLayouts=Aucune disposition enregistrée. Organisez votre Bureau comme vous le souhaitez, puis donnez-lui un nom et enregistrez-le.
+LayoutIcons.one={0} icône
+LayoutIcons={0} icônes
+LayoutHidden.one={0} masquée
+LayoutHidden={0} masquées
+AutoHeader=Sauvegardes automatiques
+AutoHint=Kozy Desk mémorise l'emplacement de vos icônes à chaque exécution. Si elles se mélangent (ex. après avoir utilisé un projecteur), rétablissez-les avec « Récupérer ma disposition » dans le menu de la barre des tâches ou depuis cette page.
+NoAutos=Aucune sauvegarde pour l'instant.
+RestoreBackup=Rétablir
+Today=Aujourd'hui {0}
+Yesterday=Hier {0}
+
+# --- Commun
+Save=Enregistrer
+Cancel=Annuler
+Folder=Dossier
+Shortcut=Raccourci
+SystemIcon=Icône système
+SystemIconsNote=Vous pouvez masquer les icônes système comme la Corbeille et Ce PC dans les paramètres de Windows :
+SystemIconsLink=Ouvrir les paramètres de Windows
+
+# --- Noms des dossiers par type
+Category.images=Images
+Category.documents=Documents
+Category.videos=Vidéos
+Category.music=Musique
+Category.archives=Fichiers compressés
+Category.installers=Programmes d'installation
+Category.code=Code
+Category.folders=Dossiers
+Category.other=Autres
+
+# --- Pro
+BuyPro=Passer à Pro
+ProOwned=Kozy Desk Pro est activé
+ProTitle=Cette fonction fait partie de Pro
+ProTidyText=Votre Bureau, vos Téléchargements et les dossiers de votre choix sont rangés par type en un clic, ou automatiquement à l'heure choisie. Chaque rangement peut être annulé.
+ProTidyCount.one=Il y a actuellement {0} fichier en vrac sur votre Bureau.
+ProTidyCount=Il y a actuellement {0} fichiers en vrac sur votre Bureau.
+ProRulesText=Créez vos propres règles : les fichiers contenant « facture » vont dans Factures, les fichiers .psd dans Créations. Le rangement suit vos règles.
+ProLayoutsText=Enregistrez l'emplacement de vos icônes sous un nom et revenez-y en un clic depuis le menu de la barre des tâches. Les sauvegardes automatiques ci-dessous sont gratuites.
+ProSelectiveText=Un clic masque uniquement les éléments choisis au lieu de toutes les icônes ; les autres restent en place.
+BuyOnlyInStore=L'achat fonctionne lorsque Kozy Desk est installé depuis le Microsoft Store.
+BuyFailed=Impossible de joindre le Microsoft Store. Vérifiez votre connexion Internet et réessayez.

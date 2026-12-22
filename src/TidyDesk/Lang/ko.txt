@@ -1,0 +1,216 @@
+# Kozy Desk — 한국어
+_Name=한국어
+_Culture=ko-KR
+_DateFormat=M월 d일 HH:mm
+
+ArchiveFolder=바탕 화면 보관함
+
+# --- 작업 표시줄 메뉴
+TaskHide=아이콘 숨기기
+TaskHideHint=바탕 화면의 아이콘을 숨깁니다(설정에서 고른 대로)
+TaskShow=아이콘 표시
+TaskShowHint=숨긴 아이콘을 다시 표시합니다
+TaskTidy=바탕 화면 정리
+TaskTidyHint=흩어진 파일을 종류별 보관 폴더로 옮깁니다
+TaskTidyAll=지금 모두 정리
+TaskTidyAllHint=바탕 화면, 다운로드, 추가한 폴더를 한 번에 정리합니다
+TaskUndo=마지막 정리 취소
+TaskUndoHint=마지막 정리에서 옮긴 파일을 원래 위치로 되돌립니다
+TaskSettings=설정
+TaskSettingsHint=숨길 항목과 정리할 항목을 선택합니다
+TaskRecover=배치 복구
+TaskRecoverHint=아이콘이 흐트러졌을 때 마지막 정상 배치로 되돌립니다
+LayoutTaskHint=“{0}” 배치로 전환
+
+# --- 메시지
+LayoutNotFound=이 배치는 더 이상 없습니다. 설정 → 배치에서 확인하세요.
+NothingToRecover=복구할 다른 배치가 없습니다. 아이콘이 이미 마지막으로 저장된 위치에 있습니다.
+NothingToUndo=취소할 정리가 없습니다.
+SomeFailed=항목 {0}개를 옮기지 못했습니다(열려 있거나 사용 중일 수 있습니다):
+UndoGone=항목 {0}개가 더 이상 보관함에 없어(삭제되었거나 이동되었을 수 있음) 되돌리지 못했습니다:
+UndoDriveMissing=항목 {0}개가 연결되지 않은 드라이브에 있습니다. 드라이브를 연결한 뒤 실행 취소를 다시 누르세요:
+Busy=Kozy Desk가 다른 작업이 끝나기를 기다리고 있습니다. 잠시 후 다시 시도하세요.
+Error=오류가 발생했습니다:
+
+# --- 설정 창
+SettingsTitle=Kozy Desk 설정
+SettingsSubtitle=원하는 방식으로 바탕 화면을 깔끔하게
+TabHide=숨기기
+TabTidy=정리
+TabRules=규칙
+TabLayouts=배치
+
+# --- 모양 및 언어
+AppearanceHeader=모양
+ThemeLight=밝게
+ThemeDark=어둡게
+LanguageHeader=언어
+LanguageSystem=시스템 언어
+
+# --- 규칙 탭
+RulesHeader=정리 규칙
+RulesHint=정리할 때(직접 또는 자동으로) 이 규칙을 먼저 확인합니다. 조건에 맞는 파일은 종류별 폴더가 아니라 직접 고른 폴더로 이동합니다. 위에 있는 규칙이 우선합니다.
+NewRule=새 규칙
+EditRule=규칙 편집
+RuleNameLabel=이름에 포함된 단어
+RuleNamePlaceholder=예: 청구서, 영수증
+RuleExtLabel=확장자
+RuleExtPlaceholder=예: pdf, psd
+RuleConditionHint=하나 또는 둘 다 입력하세요. 여러 개는 쉼표로 구분합니다. 대소문자와 악센트 차이는 구분하지 않습니다.
+RuleTargetLabel=이동할 위치
+RuleTargetPlaceholder=폴더 이름(예: 청구서)
+PickFolder=폴더 선택
+RuleTargetHint=이름만 입력하면 보관함 안에 폴더가 만들어집니다(바탕 화면 보관함\청구서, 다운로드\청구서). “폴더 선택”으로 PC의 어떤 폴더든 고를 수 있습니다.
+RuleScopeLabel=적용 위치
+ScopeDesktop=바탕 화면
+ScopeDownloads=다운로드
+AddRule=규칙 추가
+SaveRule=변경 내용 적용
+Edit=편집
+MoveUp=위로 이동
+NoRules=아직 규칙이 없습니다. 예를 들어 이름에 “청구서”가 들어간 파일은 청구서 폴더로, .psd 파일은 디자인 폴더로 보낼 수 있습니다.
+RulesSaveNote=규칙은 아래의 저장 단추를 누르면 저장됩니다.
+RuleNeedsCondition=“이름에 포함된 단어” 또는 “확장자”를 입력하세요.
+RuleNeedsTarget=폴더 이름을 입력하거나 폴더를 선택하세요.
+RuleOr=\s또는\s
+Quote=“{0}”
+RuleTitleBoth=이름에 {0}이(가) 포함된 {1} 파일
+RuleTitleWords=이름에 {0}이(가) 포함된 파일
+RuleTitleExts={0} 파일
+RuleTargetFolder={0} 폴더
+RuleMatchesNone=현재 이 규칙에 맞는 파일이 없습니다.
+RuleMatches=현재 파일 {0}개가 이 규칙에 맞습니다.
+Everywhere=모든 위치
+RemovedFolder=(제거된 폴더)
+
+# --- 숨기기 탭
+HideHeader=작업 표시줄 단추를 클릭하면
+ModeAllTitle=모든 아이콘 숨기기
+ModeAllHint=바탕 화면이 완전히 깨끗해집니다.
+ModeSelectedTitle=선택한 항목만 숨기기
+ModeSelectedHint=선택한 항목만 사라지고 나머지는 그대로 남습니다.
+SearchPlaceholder=바탕 화면 검색
+SelectAll=모두 선택
+ClearSelection=지우기
+SelectedCount={1}개 중 {0}개 선택됨
+EmptyDesktop=여기에 표시할 항목이 없습니다.
+HiddenNow=숨겨짐
+ShowHiddenWarning=Windows가 숨김 파일을 표시하도록 설정되어 있어서 선택한 항목이 계속 흐리게 보입니다. 파일 탐색기에서 보기 → 표시 → 숨긴 항목을 끄세요.
+HideSafeNote=파일이 삭제되거나 이동되지 않습니다. 보이지 않게만 됩니다.
+
+# --- 정리 탭
+TidyHeader=어떤 파일 형식을 옮길까요?
+TidyHint=선택하지 않은 형식은 그대로 둡니다. 나만의 규칙이 이보다 먼저 적용됩니다.
+MoreOptions=기타 옵션
+TidyFoldersTitle=폴더도 정리
+TidyFoldersHint=폴더도 “폴더” 항목으로 옮깁니다(예: 다운로드에서 압축을 푼 폴더).
+TidyShortcutsTitle=바로 가기도 정리
+TidyShortcutsHint=앱 및 웹 사이트 바로 가기도 보관함으로 옮깁니다.
+TidyNow=지금 정리
+LastTidy=마지막 정리: {1} · {0}개
+NoTidyYet=취소할 정리가 없습니다.
+UndoButton=실행 취소
+OpenArchiveLink=보관함 열기
+OpenDownloadsLink=폴더 열기
+
+# --- 위치 및 자동 정리
+LocationsHeader=어디를 정리할까요?
+LocationsHint=한 번만 설정하면 나머지는 Kozy Desk가 알아서 합니다. 바탕 화면의 파일은 “바탕 화면 보관함”으로, 다른 폴더의 파일은 해당 폴더 안의 종류별 폴더로 옮겨집니다. 모든 정리는 취소할 수 있습니다.
+LocationCountNone=지금은 정리할 항목이 없습니다
+LocationCount=정리할 항목 {0}개
+ConfirmTidy=확인하고 정리
+PreviewHeader=어디로 옮겨지나요
+AndMore=… 외 {0}개
+AddFolder=폴더 추가
+AddAnyway=그래도 추가
+RemoveFolder=제거
+FolderMissing=폴더를 찾을 수 없습니다: {0}
+FolderInvalid=이 폴더에 접근할 수 없습니다.
+FolderNoAccess=이 폴더 안을 볼 권한이 없습니다.
+FolderIsDriveRoot=드라이브 전체(C:\ 또는 D:\ 등)는 추가할 수 없습니다. 그 안의 폴더를 선택하세요.
+FolderAlreadyAdded=이 폴더는 이미 목록에 있습니다.
+FolderOverlaps=이 폴더는 “{0}”와(과) 중첩되어 있습니다. 중첩된 폴더는 서로의 종류별 폴더를 섞어 버리므로 추가할 수 없습니다.
+FolderIsSystem=Windows 또는 프로그램 폴더입니다. 이곳의 파일을 옮기면 PC가 손상될 수 있으므로 추가할 수 없습니다.
+FolderWarnPrefix=“{0}” 폴더:
+FolderLooksLikeProject=소프트웨어나 게임 프로젝트로 보입니다. 파일을 옮기면 프로젝트가 손상될 수 있습니다.
+FolderLooksLikeProgram=설치된 프로그램으로 보입니다(.exe 및 .dll 파일이 있음). 파일을 옮기면 프로그램이 손상될 수 있습니다.
+
+AutoOff=끄기
+AutoEveryDays=일정 간격으로
+AutoAtLogon=로그인할 때
+AutoDaysPrefix=
+AutoDaysAt=일마다, 시각
+AutoAgePrefix=
+AutoAgeSuffix=일보다 오래된 파일만
+Change=변경
+Done=완료
+ScheduleHint=그 시각에 PC가 꺼져 있으면 다음에 켤 때 정리합니다. 0일로 두면 기간 제한이 없습니다(최근 10분 이내에 변경된 파일은 그래도 건드리지 않습니다). 저장을 누르면 적용됩니다.
+ScheduleBadDays=일수는 1에서 {0} 사이여야 합니다.
+ScheduleBadTime=시각을 18:00 형식으로 입력하세요.
+ScheduleBadAge=기간 제한은 0에서 {0}일 사이여야 합니다.
+ScheduleOff=자동 정리가 꺼져 있습니다
+ScheduleAge={0}일보다 오래된 파일
+ScheduleDaily=매일 {0}
+ScheduleWeekly=매주 {0}
+ScheduleEveryDays={0}일마다 {1}
+AutoFailed=마지막 자동 정리({1})에서 항목 {0}개를 옮기지 못했습니다
+SentenceEnd=.
+ScheduleFailed=자동 정리를 Windows에 등록하지 못했습니다:
+AutoNotifyOption=자동 정리 후 알림 표시
+AutoNotifyOptionHint=알림을 클릭하면 해당 정리가 취소됩니다.
+AutoNotifyTitle=Kozy Desk가 정리했습니다
+AutoNotifyText={1}: 항목 {0}개를 종류별 폴더로 옮겼습니다. 취소하려면 클릭하세요.
+TaskDescription=Kozy Desk 자동 정리. Kozy Desk 설정에서 끌 수 있습니다.
+
+# --- 배치 탭
+LayoutsHeader=바탕 화면 배치
+LayoutsHint=현재 아이콘 위치와 '선택한 항목만 숨기기'로 숨긴 항목을 이름을 붙여 저장합니다. 파일 자체는 저장되지 않습니다. 배치로 돌아가려면 옆의 적용을 누르거나, 작업 표시줄의 Kozy Desk를 마우스 오른쪽 단추로 클릭하고 배치 이름을 고르세요.
+LayoutNamePlaceholder=배치 이름(예: 업무, 게임, 발표)
+SaveLayout=현재 배치 저장
+DefaultLayoutName=배치 {0}
+Apply=적용
+UpdateLayout=업데이트
+UpdateLayoutHint=이 배치를 현재 바탕 화면 상태로 바꿉니다
+Delete=삭제
+ConfirmDelete=확실한가요?
+NoLayouts=아직 저장된 배치가 없습니다. 바탕 화면을 원하는 대로 정돈한 다음 이름을 붙여 저장하세요.
+LayoutIcons=아이콘 {0}개
+LayoutHidden=숨김 {0}개
+AutoHeader=자동 백업
+AutoHint=Kozy Desk는 실행될 때마다 아이콘 위치를 기억합니다. 아이콘이 흐트러지면(예: 프로젝터 사용 후) 작업 표시줄 메뉴의 “배치 복구” 또는 여기에서 되돌릴 수 있습니다.
+NoAutos=아직 백업이 없습니다.
+RestoreBackup=복원
+Today=오늘 {0}
+Yesterday=어제 {0}
+
+# --- 공통
+Save=저장
+Cancel=취소
+Folder=폴더
+Shortcut=바로 가기
+SystemIcon=시스템 아이콘
+SystemIconsNote=휴지통, 내 PC 같은 시스템 아이콘은 Windows 설정에서 숨길 수 있습니다.
+SystemIconsLink=Windows 설정 열기
+
+# --- 종류별 폴더 이름
+Category.images=사진
+Category.documents=문서
+Category.videos=동영상
+Category.music=음악
+Category.archives=압축 파일
+Category.installers=설치 파일
+Category.code=코드
+Category.folders=폴더
+Category.other=기타
+
+# --- Pro
+BuyPro=Pro로 업그레이드
+ProOwned=Kozy Desk Pro 사용 중
+ProTitle=Pro 기능입니다
+ProTidyText=바탕 화면, 다운로드 폴더와 선택한 폴더를 클릭 한 번으로 종류별로 정리합니다. 정한 시간에 자동으로 정리할 수도 있습니다. 모든 정리는 되돌릴 수 있습니다.
+ProTidyCount=지금 바탕 화면에 흩어진 파일이 {0}개 있습니다.
+ProRulesText=나만의 규칙을 만드세요. 이름에 “청구서”가 들어간 파일은 청구서 폴더로, .psd 파일은 디자인 폴더로 옮겨집니다. 정리는 규칙에 따라 이루어집니다.
+ProLayoutsText=아이콘 배치에 이름을 붙여 저장하고 작업 표시줄 메뉴에서 클릭 한 번으로 되돌아갈 수 있습니다. 아래의 자동 백업은 무료입니다.
+ProSelectiveText=클릭 한 번으로 모든 아이콘 대신 선택한 항목만 숨깁니다. 나머지 아이콘은 그대로 있습니다.
+BuyOnlyInStore=Microsoft Store에서 Kozy Desk를 설치한 경우에만 구매할 수 있습니다.
+BuyFailed=Microsoft Store에 연결할 수 없습니다. 인터넷 연결을 확인한 후 다시 시도하세요.

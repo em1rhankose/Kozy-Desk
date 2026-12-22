@@ -1,0 +1,216 @@
+# Kozy Desk — 日本語
+_Name=日本語
+_Culture=ja-JP
+_DateFormat=M月d日 HH:mm
+
+ArchiveFolder=デスクトップ アーカイブ
+
+# --- タスク バーのメニュー
+TaskHide=アイコンを非表示
+TaskHideHint=デスクトップのアイコンを非表示にします (設定での選択に従います)
+TaskShow=アイコンを表示
+TaskShowHint=非表示にしたアイコンを元に戻します
+TaskTidy=デスクトップを整理
+TaskTidyHint=散らばったファイルを種類別のアーカイブ フォルダーに移動します
+TaskTidyAll=今すぐすべて整理
+TaskTidyAllHint=デスクトップ、ダウンロード、追加したフォルダーをまとめて整理します
+TaskUndo=前回の整理を元に戻す
+TaskUndoHint=前回の整理で移動したファイルを元の場所に戻します
+TaskSettings=設定
+TaskSettingsHint=非表示にするものと整理するものを選びます
+TaskRecover=配置を復元
+TaskRecoverHint=アイコンが乱れたときに、最後の正常な配置に戻します
+LayoutTaskHint=「{0}」の配置に切り替え
+
+# --- メッセージ
+LayoutNotFound=この配置はもう存在しません。[設定] → [配置] を確認してください。
+NothingToRecover=復元できる別の配置はありません。アイコンはすでに最後に保存された位置にあります。
+NothingToUndo=元に戻せる整理はありません。
+SomeFailed={0} 個の項目を移動できませんでした (開いているか使用中の可能性があります):
+UndoGone={0} 個の項目はアーカイブにありません (削除または移動された可能性があります)。元に戻せませんでした:
+UndoDriveMissing={0} 個の項目は接続されていないドライブにあります。ドライブを接続してから、もう一度「元に戻す」を押してください:
+Busy=Kozy Desk は別の処理が終わるのを待っています。少ししてからもう一度お試しください。
+Error=エラーが発生しました:
+
+# --- 設定ウィンドウ
+SettingsTitle=Kozy Desk の設定
+SettingsSubtitle=デスクトップを思いどおりにすっきり
+TabHide=非表示
+TabTidy=整理
+TabRules=ルール
+TabLayouts=配置
+
+# --- 外観と言語
+AppearanceHeader=外観
+ThemeLight=ライト
+ThemeDark=ダーク
+LanguageHeader=言語
+LanguageSystem=システムの言語
+
+# --- ルール タブ
+RulesHeader=整理のルール
+RulesHint=整理するとき (手動でも自動でも) まずこれらのルールが確認されます。一致したファイルは種類別のフォルダーではなく、選んだフォルダーに移動します。上にあるルールが優先されます。
+NewRule=新しいルール
+EditRule=ルールを編集
+RuleNameLabel=名前に含まれる語
+RuleNamePlaceholder=例: 請求書, 領収書
+RuleExtLabel=拡張子
+RuleExtPlaceholder=例: pdf, psd
+RuleConditionHint=どちらか一方、または両方を入力します。複数ある場合はコンマで区切ります。大文字と小文字、アクセント記号の違いは区別されません。
+RuleTargetLabel=移動先
+RuleTargetPlaceholder=フォルダー名 (例: 請求書)
+PickFolder=フォルダーを選択
+RuleTargetHint=名前だけを入力すると、アーカイブ内にフォルダーが作成されます (デスクトップ アーカイブ\請求書、ダウンロード\請求書)。[フォルダーを選択] で PC 上の任意のフォルダーを選べます。
+RuleScopeLabel=対象
+ScopeDesktop=デスクトップ
+ScopeDownloads=ダウンロード
+AddRule=ルールを追加
+SaveRule=変更を適用
+Edit=編集
+MoveUp=上へ移動
+NoRules=まだルールはありません。たとえば、名前に「請求書」を含むファイルを「請求書」フォルダーに、.psd ファイルを「デザイン」フォルダーに送れます。
+RulesSaveNote=ルールは下の [保存] で保存されます。
+RuleNeedsCondition=[名前に含まれる語] または [拡張子] を入力してください。
+RuleNeedsTarget=フォルダー名を入力するか、フォルダーを選択してください。
+RuleOr=または
+Quote=「{0}」
+RuleTitleBoth=名前に {0} を含む {1} ファイル
+RuleTitleWords=名前に {0} を含むファイル
+RuleTitleExts={0} ファイル
+RuleTargetFolder=「{0}」フォルダー
+RuleMatchesNone=現在、このルールに一致するファイルはありません。
+RuleMatches=現在、{0} 個のファイルがこのルールに一致しています。
+Everywhere=すべての場所
+RemovedFolder=(削除されたフォルダー)
+
+# --- 非表示タブ
+HideHeader=タスク バーのボタンをクリックしたとき
+ModeAllTitle=すべてのアイコンを非表示
+ModeAllHint=デスクトップが完全にすっきりします。
+ModeSelectedTitle=選んだものだけ非表示
+ModeSelectedHint=選んだ項目だけが消え、ほかはそのまま残ります。
+SearchPlaceholder=デスクトップを検索
+SelectAll=すべて選択
+ClearSelection=クリア
+SelectedCount={1} 個中 {0} 個を選択
+EmptyDesktop=表示する項目はありません。
+HiddenNow=非表示中
+ShowHiddenWarning=Windows が隠しファイルを表示する設定になっているため、選んだ項目は薄く表示されたままになります。エクスプローラーの [表示] → [表示] → [隠しファイル] をオフにしてください。
+HideSafeNote=ファイルが削除されたり移動されたりすることはありません。見えなくなるだけです。
+
+# --- 整理タブ
+TidyHeader=どの種類のファイルを移動しますか?
+TidyHint=選ばれていない種類はそのまま残ります。独自のルールはこれより先に適用されます。
+MoreOptions=その他のオプション
+TidyFoldersTitle=フォルダーも整理
+TidyFoldersHint=フォルダーも「フォルダー」区分に移動します (例: ダウンロードで展開した zip フォルダー)。
+TidyShortcutsTitle=ショートカットも整理
+TidyShortcutsHint=アプリや Web サイトのショートカットもアーカイブに移動します。
+TidyNow=今すぐ整理
+LastTidy=前回の整理: {1} · {0} 個
+NoTidyYet=元に戻せる整理はありません。
+UndoButton=元に戻す
+OpenArchiveLink=アーカイブを開く
+OpenDownloadsLink=フォルダーを開く
+
+# --- 場所と自動整理
+LocationsHeader=どこを整理しますか?
+LocationsHint=一度設定すれば、あとは Kozy Desk におまかせ。デスクトップのファイルは「デスクトップ アーカイブ」へ、ほかのフォルダーのファイルはそのフォルダー内の種類別フォルダーへ移動します。どの整理も元に戻せます。
+LocationCountNone=いま整理するものはありません
+LocationCount=整理対象: {0} 個
+ConfirmTidy=確認して整理
+PreviewHeader=どこへ移動するか
+AndMore=… ほか {0} 個
+AddFolder=フォルダーを追加
+AddAnyway=それでも追加
+RemoveFolder=削除
+FolderMissing=フォルダーが見つかりません: {0}
+FolderInvalid=このフォルダーにアクセスできません。
+FolderNoAccess=このフォルダーの中を見る権限がありません。
+FolderIsDriveRoot=ドライブ全体 (C:\ や D:\ など) は追加できません。その中のフォルダーを選んでください。
+FolderAlreadyAdded=このフォルダーはすでに一覧にあります。
+FolderOverlaps=このフォルダーは「{0}」と入れ子になっています。入れ子のフォルダーは互いの種類別フォルダーを混同するため、追加できません。
+FolderIsSystem=これは Windows またはプログラムのフォルダーです。ここのファイルを移動すると PC が正常に動かなくなるおそれがあるため、追加できません。
+FolderWarnPrefix=「{0}」フォルダー:
+FolderLooksLikeProject=ソフトウェアやゲームのプロジェクトのようです。ファイルを移動するとプロジェクトが壊れるおそれがあります。
+FolderLooksLikeProgram=インストール済みのプログラムのようです (.exe と .dll ファイルがあります)。ファイルを移動するとプログラムが動かなくなるおそれがあります。
+
+AutoOff=オフ
+AutoEveryDays=定期的に
+AutoAtLogon=サインイン時
+AutoDaysPrefix=
+AutoDaysAt=日ごと、時刻
+AutoAgePrefix=
+AutoAgeSuffix=日より古いファイルのみ
+Change=変更
+Done=完了
+ScheduleHint=その時刻に PC の電源が切れている場合は、次に起動したときに整理します。0 日にすると日数の制限はなくなります (直近 10 分以内に変更されたファイルには触れません)。[保存] を押すと有効になります。
+ScheduleBadDays=日数は 1 ～ {0} の範囲で指定してください。
+ScheduleBadTime=時刻は 18:00 のように入力してください。
+ScheduleBadAge=日数の制限は 0 ～ {0} 日の範囲で指定してください。
+ScheduleOff=自動整理はオフです
+ScheduleAge={0} 日より古いファイル
+ScheduleDaily=毎日 {0}
+ScheduleWeekly=毎週 {0}
+ScheduleEveryDays={0} 日ごと {1}
+AutoFailed=前回の自動整理 ({1}) で {0} 個の項目を移動できませんでした
+SentenceEnd=。
+ScheduleFailed=自動整理を Windows に登録できませんでした:
+AutoNotifyOption=自動整理の後に通知する
+AutoNotifyOptionHint=通知をクリックすると、その整理を元に戻せます。
+AutoNotifyTitle=Kozy Desk が整理しました
+AutoNotifyText={1}: {0} 個の項目を種類別フォルダーに移動しました。クリックすると元に戻せます。
+TaskDescription=Kozy Desk の自動整理。Kozy Desk の設定でオフにできます。
+
+# --- 配置タブ
+LayoutsHeader=デスクトップの配置
+LayoutsHint=アイコンの現在の位置と「選んだものだけ非表示」で非表示にしたものを名前を付けて保存します。ファイルそのものは保存されません。その配置に戻すには、横の「適用」を押すか、タスク バーの Kozy Desk を右クリックして配置の名前を選びます。
+LayoutNamePlaceholder=配置の名前 (例: 仕事、ゲーム、プレゼン)
+SaveLayout=現在の配置を保存
+DefaultLayoutName=配置 {0}
+Apply=適用
+UpdateLayout=更新
+UpdateLayoutHint=この配置を現在のデスクトップの状態で置き換えます
+Delete=削除
+ConfirmDelete=よろしいですか?
+NoLayouts=保存された配置はまだありません。デスクトップを好きなように並べてから、名前を付けて保存してください。
+LayoutIcons=アイコン {0} 個
+LayoutHidden=非表示 {0} 個
+AutoHeader=自動バックアップ
+AutoHint=Kozy Desk は起動するたびにアイコンの位置を記録します。アイコンが乱れたとき (プロジェクターを使った後など) は、タスク バーのメニューの「配置を復元」か、ここから元に戻せます。
+NoAutos=バックアップはまだありません。
+RestoreBackup=復元
+Today=今日 {0}
+Yesterday=昨日 {0}
+
+# --- 共通
+Save=保存
+Cancel=キャンセル
+Folder=フォルダー
+Shortcut=ショートカット
+SystemIcon=システム アイコン
+SystemIconsNote=ごみ箱や PC などのシステム アイコンは Windows の設定で非表示にできます:
+SystemIconsLink=Windows の設定を開く
+
+# --- 種類別フォルダーの名前
+Category.images=画像
+Category.documents=ドキュメント
+Category.videos=ビデオ
+Category.music=ミュージック
+Category.archives=圧縮ファイル
+Category.installers=インストーラー
+Category.code=コード
+Category.folders=フォルダー
+Category.other=その他
+
+# --- Pro
+BuyPro=Pro にアップグレード
+ProOwned=Kozy Desk Pro が有効です
+ProTitle=これは Pro の機能です
+ProTidyText=デスクトップ、ダウンロード、選んだフォルダーをワンクリックで種類別に整理します。設定した時刻に自動で整理することもできます。整理はいつでも元に戻せます。
+ProTidyCount=デスクトップに散らばったファイルが今 {0} 個あります。
+ProRulesText=独自のルールを作成できます。名前に「請求書」を含むファイルは「請求書」へ、.psd ファイルは「デザイン」へ。整理はルールに従って行われます。
+ProLayoutsText=アイコンの配置に名前を付けて保存し、タスク バーのメニューからワンクリックで戻せます。下の自動バックアップは無料です。
+ProSelectiveText=ワンクリックで、すべてのアイコンではなく選んだ項目だけを非表示にします。ほかのアイコンはそのままです。
+BuyOnlyInStore=購入は、Microsoft Store から Kozy Desk をインストールした場合に利用できます。
+BuyFailed=Microsoft Store に接続できませんでした。インターネット接続を確認して、もう一度お試しください。

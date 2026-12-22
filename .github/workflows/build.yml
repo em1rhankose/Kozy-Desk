@@ -1,0 +1,37 @@
+name: build
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+
+      - name: Test
+        run: dotnet test tests/TidyDesk.Tests -c Release
+
+      - name: Build
+        run: dotnet build src/TidyDesk -c Release -o publish
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: KozyDesk
+          path: publish/KozyDesk.exe
+
+      - name: Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "${{ github.ref_name }}" publish/KozyDesk.exe --title "Kozy Desk ${{ github.ref_name }}" --generate-notes

@@ -1,0 +1,228 @@
+# Kozy Desk — Deutsch
+_Name=Deutsch
+_Culture=de-DE
+_DateFormat=d. MMM HH:mm
+
+ArchiveFolder=Desktop-Archiv
+
+# --- Taskleistenmenü
+TaskHide=Symbole ausblenden
+TaskHideHint=Blendet die Desktopsymbole aus (wie in den Einstellungen festgelegt)
+TaskShow=Symbole anzeigen
+TaskShowHint=Zeigt ausgeblendete Symbole wieder an
+TaskTidy=Desktop aufräumen
+TaskTidyHint=Verschiebt herumliegende Dateien in einen nach Typ sortierten Archivordner
+TaskTidyAll=Jetzt überall aufräumen
+TaskTidyAllHint=Räumt Desktop, Downloads und Ihre hinzugefügten Ordner in einem Durchgang auf
+TaskUndo=Letztes Aufräumen rückgängig machen
+TaskUndoHint=Legt die beim letzten Aufräumen verschobenen Dateien wieder an ihren alten Platz
+TaskSettings=Einstellungen
+TaskSettingsHint=Legen Sie fest, was ausgeblendet und was aufgeräumt wird
+TaskRecover=Meine Anordnung wiederherstellen
+TaskRecoverHint=Stellt die letzte korrekte Anordnung Ihrer Symbole wieder her
+LayoutTaskHint=Zur Anordnung „{0}“ wechseln
+
+# --- Meldungen
+LayoutNotFound=Diese Anordnung gibt es nicht mehr. Prüfen Sie Einstellungen → Anordnungen.
+NothingToRecover=Es gibt keine andere Anordnung zum Wiederherstellen; Ihre Symbole sind bereits dort, wo sie zuletzt gespeichert wurden.
+NothingToUndo=Es gibt nichts rückgängig zu machen.
+SomeFailed.one={0} Element konnte nicht verschoben werden (es ist möglicherweise geöffnet oder in Verwendung):
+SomeFailed={0} Elemente konnten nicht verschoben werden (sie sind möglicherweise geöffnet oder in Verwendung):
+UndoGone.one={0} Element ist nicht mehr im Archiv (es wurde möglicherweise gelöscht oder verschoben) und konnte nicht zurückgeholt werden:
+UndoGone={0} Elemente sind nicht mehr im Archiv (sie wurden möglicherweise gelöscht oder verschoben) und konnten nicht zurückgeholt werden:
+UndoDriveMissing.one={0} Element liegt auf einem Laufwerk, das nicht angeschlossen ist. Schließen Sie das Laufwerk an und klicken Sie erneut auf „Rückgängig“:
+UndoDriveMissing={0} Elemente liegen auf einem Laufwerk, das nicht angeschlossen ist. Schließen Sie das Laufwerk an und klicken Sie erneut auf „Rückgängig“:
+Busy=Kozy Desk wartet, bis eine andere Aufgabe abgeschlossen ist. Bitte versuchen Sie es gleich noch einmal.
+Error=Ein Fehler ist aufgetreten:
+
+# --- Einstellungsfenster
+SettingsTitle=Kozy-Desk-Einstellungen
+SettingsSubtitle=Räumen Sie Ihren Desktop so auf, wie Sie es möchten
+TabHide=Ausblenden
+TabTidy=Aufräumen
+TabRules=Regeln
+TabLayouts=Anordnungen
+
+# --- Darstellung und Sprache
+AppearanceHeader=Darstellung
+ThemeLight=Hell
+ThemeDark=Dunkel
+LanguageHeader=Sprache
+LanguageSystem=Systemsprache
+
+# --- Registerkarte Regeln
+RulesHeader=Aufräumregeln
+RulesHint=Beim Aufräumen (von Hand oder automatisch) werden zuerst diese Regeln geprüft: Passende Dateien kommen in den von Ihnen gewählten Ordner statt in einen Typordner. Die oberste Regel hat Vorrang.
+NewRule=Neue Regel
+EditRule=Regel bearbeiten
+RuleNameLabel=Name enthält
+RuleNamePlaceholder=z. B. Rechnung, Quittung
+RuleExtLabel=Dateiendungen
+RuleExtPlaceholder=z. B. pdf, psd
+RuleConditionHint=Füllen Sie eines oder beide Felder aus. Mehrere Einträge durch Kommas trennen. Groß-/Kleinschreibung und Akzente spielen keine Rolle.
+RuleTargetLabel=Verschieben nach
+RuleTargetPlaceholder=Ordnername, z. B. Rechnungen
+PickFolder=Ordner auswählen
+RuleTargetHint=Ein einfacher Name legt den Ordner im Archiv an (Desktop-Archiv\Rechnungen, Downloads\Rechnungen). Mit „Ordner auswählen“ können Sie einen beliebigen Ordner auf Ihrem PC wählen.
+RuleScopeLabel=Wo
+ScopeDesktop=Desktop
+ScopeDownloads=Downloads
+AddRule=Regel hinzufügen
+SaveRule=Änderung übernehmen
+Edit=Bearbeiten
+MoveUp=Nach oben
+NoRules=Noch keine Regeln. Senden Sie zum Beispiel Dateien mit „Rechnung“ im Namen in den Ordner Rechnungen oder .psd-Dateien in den Ordner Entwürfe.
+RulesSaveNote=Regeln werden mit der Schaltfläche Speichern unten gespeichert.
+RuleNeedsCondition=Füllen Sie „Name enthält“ oder „Dateiendungen“ aus.
+RuleNeedsTarget=Geben Sie einen Ordnernamen ein oder wählen Sie einen Ordner aus.
+RuleOr=\soder\s
+Quote=„{0}“
+RuleTitleBoth={1}-Dateien mit {0} im Namen
+RuleTitleWords=Dateien mit {0} im Namen
+RuleTitleExts={0}-Dateien
+RuleTargetFolder=Ordner {0}
+RuleMatchesNone=Derzeit passt keine Datei zu dieser Regel.
+RuleMatches.one=Derzeit passt {0} Datei zu dieser Regel.
+RuleMatches=Derzeit passen {0} Dateien zu dieser Regel.
+Everywhere=Überall
+RemovedFolder=(entfernter Ordner)
+
+# --- Registerkarte Ausblenden
+HideHeader=Wenn Sie auf die Schaltfläche in der Taskleiste klicken
+ModeAllTitle=Alle Symbole ausblenden
+ModeAllHint=Ihr Desktop wird komplett leer.
+ModeSelectedTitle=Nur meine Auswahl ausblenden
+ModeSelectedHint=Ausgewählte Elemente verschwinden, alles andere bleibt.
+SearchPlaceholder=Desktop durchsuchen
+SelectAll=Alle auswählen
+ClearSelection=Leeren
+SelectedCount={0} von {1} ausgewählt
+EmptyDesktop=Hier gibt es nichts anzuzeigen.
+HiddenNow=Ausgeblendet
+ShowHiddenWarning=Windows ist so eingestellt, dass ausgeblendete Dateien angezeigt werden. Ausgewählte Elemente erscheinen daher weiterhin blass. Deaktivieren Sie im Datei-Explorer Anzeigen → Einblenden → Ausgeblendete Elemente.
+HideSafeNote=Nichts wird gelöscht oder verschoben. Elemente werden nur unsichtbar gemacht.
+
+# --- Registerkarte Aufräumen
+TidyHeader=Welche Dateitypen sollen verschoben werden?
+TidyHint=Nicht ausgewählte Typen bleiben, wo sie sind. Ihre eigenen Regeln gelten vorher.
+MoreOptions=Weitere Optionen
+TidyFoldersTitle=Auch Ordner aufräumen
+TidyFoldersHint=Ordner werden ebenfalls in einen Bereich „Ordner“ verschoben (z. B. entpackte Ordner in Downloads).
+TidyShortcutsTitle=Auch Verknüpfungen aufräumen
+TidyShortcutsHint=Verknüpfungen zu Apps und Websites werden ebenfalls ins Archiv verschoben.
+TidyNow=Jetzt aufräumen
+LastTidy.one=Zuletzt aufgeräumt: {1} · {0} Element
+LastTidy=Zuletzt aufgeräumt: {1} · {0} Elemente
+NoTidyYet=Nichts rückgängig zu machen.
+UndoButton=Rückgängig
+OpenArchiveLink=Archiv öffnen
+OpenDownloadsLink=Ordner öffnen
+
+# --- Orte und automatisches Aufräumen
+LocationsHeader=Was soll aufgeräumt werden?
+LocationsHint=Einmal einrichten, den Rest erledigt Kozy Desk. Dateien vom Desktop kommen ins „Desktop-Archiv“, Dateien aus anderen Ordnern in Typordner innerhalb dieser Ordner. Jedes Aufräumen lässt sich rückgängig machen.
+LocationCountNone=Derzeit gibt es nichts aufzuräumen
+LocationCount.one={0} Element zum Aufräumen
+LocationCount={0} Elemente zum Aufräumen
+ConfirmTidy=Bestätigen und aufräumen
+PreviewHeader=Was wohin kommt
+AndMore.one=… und {0} weiteres
+AndMore=… und {0} weitere
+AddFolder=Ordner hinzufügen
+AddAnyway=Trotzdem hinzufügen
+RemoveFolder=Entfernen
+FolderMissing=Ordner nicht gefunden: {0}
+FolderInvalid=Auf diesen Ordner kann nicht zugegriffen werden.
+FolderNoAccess=Ich habe keine Berechtigung, in diesen Ordner zu schauen.
+FolderIsDriveRoot=Ein ganzes Laufwerk (wie C:\ oder D:\) kann nicht hinzugefügt werden. Wählen Sie einen Ordner darin.
+FolderAlreadyAdded=Dieser Ordner ist bereits in der Liste.
+FolderOverlaps=Dieser Ordner ist mit „{0}“ verschachtelt. Verschachtelte Ordner würden ihre Typordner vermischen, daher kann er nicht hinzugefügt werden.
+FolderIsSystem=Dies ist ein Windows- oder Programmordner. Das Verschieben von Dateien hier könnte Ihren PC beschädigen, daher kann er nicht hinzugefügt werden.
+FolderWarnPrefix=„{0}“:
+FolderLooksLikeProject=Sieht aus wie ein Software- oder Spieleprojekt. Das Verschieben der Dateien könnte es beschädigen.
+FolderLooksLikeProgram=Sieht aus wie ein installiertes Programm (.exe- und .dll-Dateien). Das Verschieben der Dateien könnte es beschädigen.
+
+AutoOff=Aus
+AutoEveryDays=Regelmäßig
+AutoAtLogon=Bei der Anmeldung
+AutoDaysPrefix=Alle
+AutoDaysAt=Tag(e), um
+AutoAgePrefix=Nur Dateien, die älter sind als
+AutoAgeSuffix=Tag(e)
+Change=Ändern
+Done=Fertig
+ScheduleHint=Ist Ihr PC zu dieser Zeit ausgeschaltet, wird beim nächsten Start aufgeräumt. 0 Tage bedeutet keine Altersgrenze (in den letzten 10 Minuten geänderte Dateien bleiben trotzdem unberührt). Gilt, sobald Sie speichern.
+ScheduleBadDays=Die Anzahl der Tage muss zwischen 1 und {0} liegen.
+ScheduleBadTime=Geben Sie die Uhrzeit wie 18:00 ein.
+ScheduleBadAge=Das Alter muss zwischen 0 und {0} Tagen liegen.
+ScheduleOff=Automatisches Aufräumen ist aus
+ScheduleAge.one=Dateien älter als {0} Tag
+ScheduleAge=Dateien älter als {0} Tage
+ScheduleDaily=Täglich um {0}
+ScheduleWeekly=Wöchentlich um {0}
+ScheduleEveryDays=Alle {0} Tage um {1}
+AutoFailed.one={0} Element konnte beim letzten automatischen Aufräumen ({1}) nicht verschoben werden
+AutoFailed={0} Elemente konnten beim letzten automatischen Aufräumen ({1}) nicht verschoben werden
+SentenceEnd=.
+ScheduleFailed=Das automatische Aufräumen konnte nicht bei Windows registriert werden:
+AutoNotifyOption=Nach dem automatischen Aufräumen benachrichtigen
+AutoNotifyOptionHint=Klicken Sie auf die Benachrichtigung, um dieses Aufräumen rückgängig zu machen.
+AutoNotifyTitle=Kozy Desk hat aufgeräumt
+AutoNotifyText.one={1}: {0} Element in Typordner verschoben. Zum Rückgängigmachen klicken.
+AutoNotifyText={1}: {0} Elemente in Typordner verschoben. Zum Rückgängigmachen klicken.
+TaskDescription=Automatisches Aufräumen von Kozy Desk. Kann in den Kozy-Desk-Einstellungen ausgeschaltet werden.
+
+# --- Registerkarte Anordnungen
+LayoutsHeader=Desktop-Anordnungen
+LayoutsHint=Speichert unter einem Namen, wo Ihre Symbole gerade liegen und was Sie mit „Nur meine Auswahl ausblenden“ ausgeblendet haben; die Dateien selbst werden nicht gespeichert. Um zu einer Anordnung zurückzukehren, klicken Sie daneben auf „Anwenden“ oder klicken Sie in der Taskleiste mit der rechten Maustaste auf Kozy Desk und wählen Sie ihren Namen.
+LayoutNamePlaceholder=Name der Anordnung, z. B. Arbeit, Spielen, Präsentation
+SaveLayout=Aktuelle Anordnung speichern
+DefaultLayoutName=Anordnung {0}
+Apply=Anwenden
+UpdateLayout=Aktualisieren
+UpdateLayoutHint=Ersetzt diese Anordnung durch den aktuellen Zustand Ihres Desktops
+Delete=Löschen
+ConfirmDelete=Sicher?
+NoLayouts=Noch keine gespeicherten Anordnungen. Ordnen Sie Ihren Desktop nach Wunsch an, geben Sie ihm dann einen Namen und speichern Sie.
+LayoutIcons.one={0} Symbol
+LayoutIcons={0} Symbole
+LayoutHidden={0} ausgeblendet
+AutoHeader=Automatische Sicherungen
+AutoHint=Kozy Desk merkt sich bei jedem Start, wo Ihre Symbole liegen. Geraten sie durcheinander (z. B. nach der Nutzung eines Beamers), holen Sie sie mit „Meine Anordnung wiederherstellen“ im Taskleistenmenü oder hier zurück.
+NoAutos=Noch keine Sicherungen.
+RestoreBackup=Wiederherstellen
+Today=Heute {0}
+Yesterday=Gestern {0}
+
+# --- Allgemein
+Save=Speichern
+Cancel=Abbrechen
+Folder=Ordner
+Shortcut=Verknüpfung
+SystemIcon=Systemsymbol
+SystemIconsNote=Systemsymbole wie Papierkorb und Dieser PC können Sie in den Windows-Einstellungen ausblenden:
+SystemIconsLink=Windows-Einstellungen öffnen
+
+# --- Namen der Typordner
+Category.images=Bilder
+Category.documents=Dokumente
+Category.videos=Videos
+Category.music=Musik
+Category.archives=Komprimiert
+Category.installers=Installationsprogramme
+Category.code=Code
+Category.folders=Ordner
+Category.other=Sonstiges
+
+# --- Pro
+BuyPro=Auf Pro upgraden
+ProOwned=Kozy Desk Pro ist aktiv
+ProTitle=Dies ist eine Pro-Funktion
+ProTidyText=Ihr Desktop, Ihre Downloads und Ordner Ihrer Wahl werden mit einem Klick nach Typ sortiert – oder automatisch zur festgelegten Zeit. Jedes Aufräumen lässt sich rückgängig machen.
+ProTidyCount.one=Auf Ihrem Desktop liegt gerade {0} lose Datei.
+ProTidyCount=Auf Ihrem Desktop liegen gerade {0} lose Dateien.
+ProRulesText=Erstellen Sie eigene Regeln: Dateien mit „Rechnung“ im Namen kommen nach Rechnungen, .psd-Dateien nach Entwürfe. Aufgeräumt wird nach Ihren Regeln.
+ProLayoutsText=Speichern Sie unter einem Namen, wo Ihre Symbole liegen, und kehren Sie mit einem Klick im Taskleistenmenü dorthin zurück. Die automatischen Sicherungen unten sind kostenlos.
+ProSelectiveText=Ein Klick blendet nur die ausgewählten Elemente aus statt aller Symbole; der Rest bleibt an seinem Platz.
+BuyOnlyInStore=Der Kauf funktioniert, wenn Kozy Desk aus dem Microsoft Store installiert wurde.
+BuyFailed=Der Microsoft Store ist nicht erreichbar. Prüfen Sie Ihre Internetverbindung und versuchen Sie es erneut.

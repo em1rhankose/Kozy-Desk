@@ -1,0 +1,230 @@
+# Kozy Desk — Español
+_Name=Español
+_Culture=es-ES
+_DateFormat=d MMM HH:mm
+
+ArchiveFolder=Archivo del Escritorio
+
+# --- Menú de la barra de tareas
+TaskHide=Ocultar iconos
+TaskHideHint=Oculta los iconos del escritorio (según la configuración)
+TaskShow=Mostrar iconos
+TaskShowHint=Vuelve a mostrar los iconos ocultos
+TaskTidy=Ordenar el escritorio
+TaskTidyHint=Mueve los archivos sueltos a una carpeta de archivo clasificada por tipo
+TaskTidyAll=Ordenar todo ahora
+TaskTidyAllHint=Ordena el escritorio, Descargas y las carpetas que hayas añadido de una sola vez
+TaskUndo=Deshacer el último orden
+TaskUndoHint=Devuelve a su sitio los archivos movidos en el último orden
+TaskSettings=Configuración
+TaskSettingsHint=Elige qué se oculta y qué se ordena
+TaskRecover=Recuperar mi distribución
+TaskRecoverHint=Restaura la última distribución correcta de tus iconos
+LayoutTaskHint=Cambiar a la distribución “{0}”
+
+# --- Mensajes
+LayoutNotFound=Esta distribución ya no existe. Revisa Configuración → Distribuciones.
+NothingToRecover=No hay otra distribución que restaurar; tus iconos ya están donde se guardaron por última vez.
+NothingToUndo=No hay nada que deshacer.
+SomeFailed.one=No se pudo mover {0} elemento (puede que esté abierto o en uso):
+SomeFailed=No se pudieron mover {0} elementos (puede que estén abiertos o en uso):
+UndoGone.one={0} elemento ya no está en el archivo (puede que se haya eliminado o movido) y no se pudo recuperar:
+UndoGone={0} elementos ya no están en el archivo (puede que se hayan eliminado o movido) y no se pudieron recuperar:
+UndoDriveMissing.one={0} elemento está en una unidad que no está conectada. Conecta la unidad y pulsa Deshacer de nuevo:
+UndoDriveMissing={0} elementos están en una unidad que no está conectada. Conecta la unidad y pulsa Deshacer de nuevo:
+Busy=Kozy Desk está esperando a que termine otra tarea. Vuelve a intentarlo en un momento.
+Error=Se ha producido un error:
+
+# --- Ventana de configuración
+SettingsTitle=Configuración de Kozy Desk
+SettingsSubtitle=Despeja tu escritorio a tu manera
+TabHide=Ocultar
+TabTidy=Ordenar
+TabRules=Reglas
+TabLayouts=Distribuciones
+
+# --- Apariencia e idioma
+AppearanceHeader=Apariencia
+ThemeLight=Claro
+ThemeDark=Oscuro
+LanguageHeader=Idioma
+LanguageSystem=Idioma del sistema
+
+# --- Pestaña Reglas
+RulesHeader=Reglas de orden
+RulesHint=Al ordenar (a mano o automáticamente), primero se revisan estas reglas: los archivos que coinciden van a la carpeta que elegiste en lugar de a una carpeta por tipo. La regla de arriba va primero.
+NewRule=Nueva regla
+EditRule=Editar regla
+RuleNameLabel=El nombre contiene
+RuleNamePlaceholder=p. ej. factura, recibo
+RuleExtLabel=Extensiones
+RuleExtPlaceholder=p. ej. pdf, psd
+RuleConditionHint=Rellena uno de los campos o ambos. Separa varios valores con comas. No importan las mayúsculas ni las tildes.
+RuleTargetLabel=Mover a
+RuleTargetPlaceholder=Nombre de carpeta, p. ej. Facturas
+PickFolder=Elegir carpeta
+RuleTargetHint=Si escribes solo un nombre, la carpeta se crea dentro del archivo (Archivo del Escritorio\Facturas, Descargas\Facturas). Usa “Elegir carpeta” para seleccionar cualquier carpeta de tu PC.
+RuleScopeLabel=Dónde
+ScopeDesktop=Escritorio
+ScopeDownloads=Descargas
+AddRule=Añadir regla
+SaveRule=Aplicar cambio
+Edit=Editar
+MoveUp=Subir
+NoRules=Aún no hay reglas. Por ejemplo, envía los archivos que contengan “factura” en el nombre a Facturas, o los archivos .psd a Diseños.
+RulesSaveNote=Las reglas se guardan con el botón Guardar de abajo.
+RuleNeedsCondition=Rellena “El nombre contiene” o “Extensiones”.
+RuleNeedsTarget=Escribe un nombre de carpeta o elige una carpeta.
+RuleOr=\so\s
+Quote=“{0}”
+RuleTitleBoth=Archivos {1} con {0} en el nombre
+RuleTitleWords=Archivos con {0} en el nombre
+RuleTitleExts=Archivos {0}
+RuleTargetFolder=Carpeta {0}
+RuleMatchesNone=Ahora mismo ningún archivo cumple esta regla.
+RuleMatches.one=Ahora mismo {0} archivo cumple esta regla.
+RuleMatches=Ahora mismo {0} archivos cumplen esta regla.
+Everywhere=En todas partes
+RemovedFolder=(carpeta quitada)
+
+# --- Pestaña Ocultar
+HideHeader=Cuando haces clic en el botón de la barra de tareas
+ModeAllTitle=Ocultar todos los iconos
+ModeAllHint=Tu escritorio queda completamente despejado.
+ModeSelectedTitle=Ocultar solo lo que elija
+ModeSelectedHint=Los elementos elegidos desaparecen; todo lo demás se queda.
+SearchPlaceholder=Buscar en el escritorio
+SelectAll=Seleccionar todo
+ClearSelection=Borrar
+SelectedCount.one={0} de {1} seleccionado
+SelectedCount={0} de {1} seleccionados
+EmptyDesktop=No hay nada que mostrar aquí.
+HiddenNow=Oculto ahora
+ShowHiddenWarning=Windows está configurado para mostrar los archivos ocultos, así que los elementos elegidos seguirán viéndose atenuados. Desactiva Vista → Mostrar → Elementos ocultos en el Explorador de archivos.
+HideSafeNote=No se elimina ni se mueve nada. Los elementos solo se vuelven invisibles.
+
+# --- Pestaña Ordenar
+TidyHeader=¿Qué tipos de archivo se deben mover?
+TidyHint=Los tipos no seleccionados se quedan donde están. Tus propias reglas se aplican antes.
+MoreOptions=Más opciones
+TidyFoldersTitle=Ordenar también las carpetas
+TidyFoldersHint=Las carpetas también se mueven a una sección “Carpetas” (p. ej. carpetas descomprimidas en Descargas).
+TidyShortcutsTitle=Ordenar también los accesos directos
+TidyShortcutsHint=Los accesos directos de aplicaciones y sitios web también se mueven al archivo.
+TidyNow=Ordenar ahora
+LastTidy.one=Último orden: {1} · {0} elemento
+LastTidy=Último orden: {1} · {0} elementos
+NoTidyYet=No hay nada que deshacer.
+UndoButton=Deshacer
+OpenArchiveLink=Abrir archivo
+OpenDownloadsLink=Abrir carpeta
+
+# --- Ubicaciones y orden automático
+LocationsHeader=¿Qué se debe ordenar?
+LocationsHint=Configúralo una vez y deja que Kozy Desk haga el resto. Los archivos del escritorio van al “Archivo del Escritorio”; los de otras carpetas, a carpetas por tipo dentro de ellas. Cada orden se puede deshacer.
+LocationCountNone=Ahora mismo no hay nada que ordenar
+LocationCount.one={0} elemento por ordenar
+LocationCount={0} elementos por ordenar
+ConfirmTidy=Confirmar y ordenar
+PreviewHeader=Qué va a dónde
+AndMore.one=… y {0} más
+AndMore=… y {0} más
+AddFolder=Añadir carpeta
+AddAnyway=Añadir de todos modos
+RemoveFolder=Quitar
+FolderMissing=No se encontró la carpeta: {0}
+FolderInvalid=No se puede acceder a esta carpeta.
+FolderNoAccess=No tengo permiso para ver el contenido de esta carpeta.
+FolderIsDriveRoot=No se puede añadir una unidad entera (como C:\ o D:\). Elige una carpeta dentro de ella.
+FolderAlreadyAdded=Esta carpeta ya está en la lista.
+FolderOverlaps=Esta carpeta está anidada con “{0}”. Las carpetas anidadas mezclarían sus carpetas por tipo, así que no se puede añadir.
+FolderIsSystem=Es una carpeta de Windows o de un programa. Mover archivos aquí podría dañar tu PC, así que no se puede añadir.
+FolderWarnPrefix=“{0}”:
+FolderLooksLikeProject=Parece un proyecto de software o de juego. Mover sus archivos podría estropearlo.
+FolderLooksLikeProgram=Parece un programa instalado (tiene archivos .exe y .dll). Mover sus archivos podría estropearlo.
+
+AutoOff=Desactivado
+AutoEveryDays=Cada cierto tiempo
+AutoAtLogon=Al iniciar sesión
+AutoDaysPrefix=Cada
+AutoDaysAt=día(s), a las
+AutoAgePrefix=Solo archivos con más de
+AutoAgeSuffix=día(s)
+Change=Cambiar
+Done=Listo
+ScheduleHint=Si tu PC está apagado a esa hora, se ordenará cuando vuelvas a encenderlo. 0 días significa sin límite de antigüedad (los archivos modificados en los últimos 10 minutos nunca se tocan). Se aplica al pulsar Guardar.
+ScheduleBadDays=Los días deben estar entre 1 y {0}.
+ScheduleBadTime=Escribe la hora así: 18:00.
+ScheduleBadAge=La antigüedad debe estar entre 0 y {0} días.
+ScheduleOff=El orden automático está desactivado
+ScheduleAge.one=archivos con más de {0} día
+ScheduleAge=archivos con más de {0} días
+ScheduleDaily=Todos los días a las {0}
+ScheduleWeekly=Una vez por semana a las {0}
+ScheduleEveryDays=Cada {0} días a las {1}
+AutoFailed.one=No se pudo mover {0} elemento en el último orden automático ({1})
+AutoFailed=No se pudieron mover {0} elementos en el último orden automático ({1})
+SentenceEnd=.
+ScheduleFailed=No se pudo registrar el orden automático en Windows:
+AutoNotifyOption=Avisarme después de un orden automático
+AutoNotifyOptionHint=Haz clic en la notificación para deshacer ese orden.
+AutoNotifyTitle=Kozy Desk ha ordenado
+AutoNotifyText.one={1}: {0} elemento movido a carpetas por tipo. Haz clic para deshacer.
+AutoNotifyText={1}: {0} elementos movidos a carpetas por tipo. Haz clic para deshacer.
+TaskDescription=Orden automático de Kozy Desk. Puedes desactivarlo en la configuración de Kozy Desk.
+
+# --- Pestaña Distribuciones
+LayoutsHeader=Distribuciones del escritorio
+LayoutsHint=Guarda con un nombre dónde están ahora tus iconos y lo que ocultaste con «Ocultar solo lo que elija»; los archivos en sí no se guardan. Para volver a una distribución, pulsa Aplicar a su lado, o haz clic derecho en Kozy Desk en la barra de tareas y elige su nombre.
+LayoutNamePlaceholder=Nombre de la distribución, p. ej. Trabajo, Juegos, Presentación
+SaveLayout=Guardar la distribución actual
+DefaultLayoutName=Distribución {0}
+Apply=Aplicar
+UpdateLayout=Actualizar
+UpdateLayoutHint=Sustituye esta distribución por el aspecto actual de tu escritorio
+Delete=Eliminar
+ConfirmDelete=¿Seguro?
+NoLayouts=Aún no hay distribuciones guardadas. Organiza tu escritorio como quieras y luego ponle un nombre y guárdalo.
+LayoutIcons.one={0} icono
+LayoutIcons={0} iconos
+LayoutHidden.one={0} oculto
+LayoutHidden={0} ocultos
+AutoHeader=Copias de seguridad automáticas
+AutoHint=Kozy Desk recuerda dónde están tus iconos cada vez que se ejecuta. Si se desordenan (p. ej. después de usar un proyector), recupéralos con “Recuperar mi distribución” en el menú de la barra de tareas o desde aquí.
+NoAutos=Aún no hay copias de seguridad.
+RestoreBackup=Restaurar
+Today=Hoy {0}
+Yesterday=Ayer {0}
+
+# --- Común
+Save=Guardar
+Cancel=Cancelar
+Folder=Carpeta
+Shortcut=Acceso directo
+SystemIcon=Icono del sistema
+SystemIconsNote=Puedes ocultar iconos del sistema como la Papelera de reciclaje y Este equipo en la configuración de Windows:
+SystemIconsLink=Abrir la configuración de Windows
+
+# --- Nombres de las carpetas por tipo
+Category.images=Imágenes
+Category.documents=Documentos
+Category.videos=Vídeos
+Category.music=Música
+Category.archives=Comprimidos
+Category.installers=Instaladores
+Category.code=Código
+Category.folders=Carpetas
+Category.other=Otros
+
+# --- Pro
+BuyPro=Obtener Pro
+ProOwned=Kozy Desk Pro está activado
+ProTitle=Esta es una función Pro
+ProTidyText=Tu escritorio, Descargas y las carpetas que elijas se ordenan por tipo con un clic, o automáticamente a la hora que indiques. Cada orden se puede deshacer.
+ProTidyCount.one=Ahora mismo hay {0} archivo suelto en tu escritorio.
+ProTidyCount=Ahora mismo hay {0} archivos sueltos en tu escritorio.
+ProRulesText=Crea tus propias reglas: los archivos con “factura” en el nombre van a Facturas y los .psd a Diseños. El orden sigue tus reglas.
+ProLayoutsText=Guarda con un nombre dónde están tus iconos y vuelve a esa distribución con un clic desde el menú de la barra de tareas. Las copias automáticas de abajo son gratis.
+ProSelectiveText=Un clic oculta solo los elementos que elijas en lugar de todos los iconos; el resto se queda en su sitio.
+BuyOnlyInStore=La compra funciona cuando Kozy Desk se instala desde Microsoft Store.
+BuyFailed=No se pudo conectar con Microsoft Store. Comprueba tu conexión a Internet e inténtalo de nuevo.

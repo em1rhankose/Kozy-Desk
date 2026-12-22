@@ -1,0 +1,230 @@
+# Kozy Desk — English (fallback language: every key must exist here)
+# Key=text. {0}, {1} are filled in by the program. \n is a line break, \s a space at the start or end.
+# Plural forms: Key.one / Key.few / Key.many; Key alone is the general ("other") form.
+_Name=English
+_Culture=en-US
+_DateFormat=MMM d, HH:mm
+
+ArchiveFolder=Desktop Archive
+
+# --- Taskbar menu
+TaskHide=Hide icons
+TaskHideHint=Hides the icons on your desktop (as set in Settings)
+TaskShow=Show icons
+TaskShowHint=Brings hidden icons back
+TaskTidy=Tidy up desktop
+TaskTidyHint=Moves loose files into a categorized archive folder
+TaskTidyAll=Tidy up everywhere now
+TaskTidyAllHint=Tidies the desktop, Downloads and your added folders in one go
+TaskUndo=Undo last tidy-up
+TaskUndoHint=Puts the files from the last tidy-up back where they were
+TaskSettings=Settings
+TaskSettingsHint=Choose what gets hidden and what gets tidied
+TaskRecover=Recover my layout
+TaskRecoverHint=Brings back your last good icon arrangement
+LayoutTaskHint=Switch to the “{0}” layout
+
+# --- Messages
+LayoutNotFound=This layout no longer exists. Check Settings → Layouts.
+NothingToRecover=There is no different layout to bring back; your icons are already where they were last saved.
+NothingToUndo=There is nothing to undo.
+SomeFailed.one={0} item could not be moved (it may be open or in use):
+SomeFailed={0} items could not be moved (they may be open or in use):
+UndoGone.one={0} item is no longer in the archive (it may have been deleted or moved) and could not be brought back:
+UndoGone={0} items are no longer in the archive (they may have been deleted or moved) and could not be brought back:
+UndoDriveMissing.one={0} item is on a drive that is not connected. Connect the drive and press Undo again:
+UndoDriveMissing={0} items are on a drive that is not connected. Connect the drive and press Undo again:
+Busy=Kozy Desk is waiting for another task to finish. Please try again in a moment.
+Error=Something went wrong:
+
+# --- Settings window
+SettingsTitle=Kozy Desk Settings
+SettingsSubtitle=Declutter your desktop your way
+TabHide=Hiding
+TabTidy=Tidying
+TabRules=Rules
+TabLayouts=Layouts
+
+# --- Appearance and language
+AppearanceHeader=Appearance
+ThemeLight=Light
+ThemeDark=Dark
+LanguageHeader=Language
+LanguageSystem=System language
+
+# --- Rules tab
+RulesHeader=Tidying rules
+RulesHint=When tidying (by hand or automatically), these rules are checked first: matching files go to the folder you chose instead of a type folder. The rule on top goes first.
+NewRule=New rule
+EditRule=Edit rule
+RuleNameLabel=Name contains
+RuleNamePlaceholder=e.g. invoice, receipt
+RuleExtLabel=Extensions
+RuleExtPlaceholder=e.g. pdf, psd
+RuleConditionHint=Fill in one or both. Separate several with commas. Upper/lower case and accents don't matter.
+RuleTargetLabel=Move to
+RuleTargetPlaceholder=Folder name, e.g. Invoices
+PickFolder=Choose folder
+RuleTargetHint=A plain name creates the folder inside the archive (Desktop Archive\Invoices, Downloads\Invoices). Use “Choose folder” to pick any folder on your PC.
+RuleScopeLabel=Where
+ScopeDesktop=Desktop
+ScopeDownloads=Downloads
+AddRule=Add rule
+SaveRule=Apply change
+Edit=Edit
+MoveUp=Move up
+NoRules=No rules yet. For example, send files with “invoice” in the name to Invoices, or .psd files to Designs.
+RulesSaveNote=Rules are saved with the Save button below.
+RuleNeedsCondition=Fill in “Name contains” or “Extensions”.
+RuleNeedsTarget=Type a folder name or choose a folder.
+RuleOr=\sor\s
+Quote=“{0}”
+RuleTitleBoth={1} files with {0} in the name
+RuleTitleWords=Files with {0} in the name
+RuleTitleExts={0} files
+RuleTargetFolder={0} folder
+RuleMatchesNone=No files match this rule right now.
+RuleMatches.one=1 file matches this rule right now.
+RuleMatches={0} files match this rule right now.
+Everywhere=Everywhere
+RemovedFolder=(removed folder)
+
+# --- Hiding tab
+HideHeader=When you click the taskbar button
+ModeAllTitle=Hide all icons
+ModeAllHint=Your desktop goes completely clean.
+ModeSelectedTitle=Hide only what I pick
+ModeSelectedHint=Picked items disappear, everything else stays.
+SearchPlaceholder=Search desktop
+SelectAll=Select all
+ClearSelection=Clear
+SelectedCount={0} of {1} selected
+EmptyDesktop=Nothing to show here.
+HiddenNow=Hidden now
+ShowHiddenWarning=Windows is set to show hidden files, so picked items will still appear faded. Turn off View → Show → Hidden items in File Explorer.
+HideSafeNote=Nothing is deleted or moved. Items are only made invisible.
+
+# --- Tidying tab
+TidyHeader=Which file types should be moved?
+TidyHint=Unselected types stay where they are. Your own rules run before these.
+MoreOptions=More options
+TidyFoldersTitle=Tidy folders too
+TidyFoldersHint=Folders are moved into a “Folders” section too (e.g. unzipped folders in Downloads).
+TidyShortcutsTitle=Tidy shortcuts too
+TidyShortcutsHint=App and website shortcuts are moved into the archive as well.
+TidyNow=Tidy up now
+LastTidy.one=Last tidy-up: {1} · 1 item
+LastTidy=Last tidy-up: {1} · {0} items
+NoTidyYet=Nothing to undo.
+UndoButton=Undo
+OpenArchiveLink=Open archive
+OpenDownloadsLink=Open folder
+
+# --- Locations and automatic tidy-up
+LocationsHeader=What should be tidied?
+LocationsHint=Set it once and let Kozy Desk do the rest. Desktop files go to the “Desktop Archive”, files in other folders go into type folders inside them. Every tidy-up can be undone.
+LocationCountNone=Nothing to tidy right now
+LocationCount.one=1 item to tidy right now
+LocationCount={0} items to tidy right now
+ConfirmTidy=Confirm and tidy
+PreviewHeader=What goes where
+AndMore.one=… and 1 more
+AndMore=… and {0} more
+AddFolder=Add folder
+AddAnyway=Add anyway
+RemoveFolder=Remove
+FolderMissing=Folder not found: {0}
+FolderInvalid=This folder can't be reached.
+FolderNoAccess=I'm not allowed to look inside this folder.
+FolderIsDriveRoot=A whole drive (like C:\ or D:\) can't be added. Pick a folder inside it.
+FolderAlreadyAdded=This folder is already in the list.
+FolderOverlaps=This folder overlaps with “{0}”. Nested folders would mix up each other's type folders, so it can't be added.
+FolderIsSystem=This is a Windows or program folder. Moving files here could break your PC, so it can't be added.
+FolderWarnPrefix=“{0}”:
+FolderLooksLikeProject=Looks like a software or game project. Moving its files could break it.
+FolderLooksLikeProgram=Looks like an installed program (.exe and .dll files). Moving its files could break it.
+
+AutoOff=Off
+AutoEveryDays=On a schedule
+AutoAtLogon=When I sign in
+AutoDaysPrefix=Every
+AutoDaysAt=day(s), at
+AutoAgePrefix=Only files older than
+AutoAgeSuffix=day(s)
+Change=Change
+Done=Done
+ScheduleHint=If your PC is off at that time, it tidies when you're back. 0 days means no age limit (files changed in the last 10 minutes are still left alone). Takes effect when you Save.
+ScheduleBadDays=Days must be between 1 and {0}.
+ScheduleBadTime=Write the time like 18:00.
+ScheduleBadAge=Age must be between 0 and {0} days.
+ScheduleOff=Automatic tidy-up is off
+ScheduleAge.one=files older than 1 day
+ScheduleAge=files older than {0} days
+ScheduleDaily=Every day at {0}
+ScheduleWeekly=Weekly at {0}
+ScheduleEveryDays=Every {0} days at {1}
+AutoFailed.one=1 item couldn't be moved in the last automatic tidy-up ({1})
+AutoFailed={0} items couldn't be moved in the last automatic tidy-up ({1})
+SentenceEnd=.
+ScheduleFailed=Couldn't register the automatic tidy-up with Windows:
+AutoNotifyOption=Notify me after an automatic tidy-up
+AutoNotifyOptionHint=Click the notification to undo that tidy-up.
+AutoNotifyTitle=Kozy Desk tidied up
+AutoNotifyText.one={1}: 1 item moved into type folders. Click to undo.
+AutoNotifyText={1}: {0} items moved into type folders. Click to undo.
+TaskDescription=Kozy Desk automatic tidy-up. Turn it off in Kozy Desk settings.
+
+# --- Layouts tab
+LayoutsHeader=Desktop layouts
+LayoutsHint=Saves where your icons are right now and what you hid with “Hide only what I pick” under a name; the files themselves are not saved. To go back to a layout, click Apply next to it, or right-click Kozy Desk on the taskbar and choose the layout's name.
+LayoutNamePlaceholder=Layout name, e.g. Work, Gaming, Presenting
+SaveLayout=Save current layout
+DefaultLayoutName=Layout {0}
+Apply=Apply
+UpdateLayout=Update
+UpdateLayoutHint=Replaces this layout with how your desktop looks right now
+Delete=Delete
+ConfirmDelete=Sure?
+NoLayouts=No saved layouts yet. Arrange your desktop the way you like, then give it a name and save it.
+LayoutIcons.one=1 icon
+LayoutIcons={0} icons
+LayoutHidden={0} hidden
+AutoHeader=Automatic backups
+AutoHint=Kozy Desk remembers where your icons are every time it runs. If they get scrambled (e.g. after using a projector), bring them back with “Recover my layout” in the taskbar menu or from here.
+NoAutos=No backups yet.
+RestoreBackup=Restore
+Today=Today {0}
+Yesterday=Yesterday {0}
+
+# --- Common
+Save=Save
+Cancel=Cancel
+Folder=Folder
+Shortcut=Shortcut
+SystemIcon=System icon
+SystemIconsNote=You can hide system icons such as the Recycle Bin and This PC in Windows settings:
+SystemIconsLink=Open Windows settings
+
+# --- Type folder names (real folder names on disk: keep them short, no \ / : * ? " < > |)
+Category.images=Images
+Category.documents=Documents
+Category.videos=Videos
+Category.music=Music
+Category.archives=Compressed
+Category.installers=Installers
+Category.code=Code
+Category.folders=Folders
+Category.other=Other
+
+# --- Pro
+BuyPro=Get Pro
+ProOwned=Kozy Desk Pro is active
+ProTitle=This is a Pro feature
+ProTidyText=Your desktop, Downloads and the folders you choose are sorted by type in one click, or automatically at the time you set. Every tidy-up can be undone.
+ProTidyCount.one=There is {0} loose file on your desktop right now.
+ProTidyCount=There are {0} loose files on your desktop right now.
+ProRulesText=Write your own rules: files with “invoice” in the name go to Invoices, .psd files go to Designs. Tidying follows your rules.
+ProLayoutsText=Save where your icons are under a name and return to it in one click from the taskbar menu. The automatic backups below are free.
+ProSelectiveText=One click hides only the items you pick instead of every icon; the rest stay where they are.
+BuyOnlyInStore=Purchasing works when Kozy Desk is installed from the Microsoft Store.
+BuyFailed=Couldn't reach the Microsoft Store. Check your internet connection and try again.
