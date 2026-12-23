@@ -21,7 +21,7 @@ try {
     & "$Dir\positions.ps1" -Exe $exe -Out "$Dir\tt-once.tsv" | Out-Null
     "önce fotoğrafında görünen test dosyası: $seen / 4"
 
-    $keep = Get-Content $settings | Where-Object { $_ -notlike 'tidy.*' }
+    $keep = Get-Content $settings -Encoding UTF8 | Where-Object { $_ -notlike 'tidy.*' }
     $tmp = @($keep) + @('tidy.folders=false', 'tidy.shortcuts=false') +
            (@('images','documents','videos','music','archives','installers','code') | ForEach-Object { "tidy.skip=$_" })
     [IO.File]::WriteAllLines($settings, [string[]]$tmp)

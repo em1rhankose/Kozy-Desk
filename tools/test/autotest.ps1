@@ -31,7 +31,7 @@ try {
     & "$Dir\positions.ps1" -Exe $exe -Out "$Dir\at-once.tsv" | Out-Null
 
     # Geçici ayarlar: bütün türler kapalı, tek kural ".tdtest → TidyDeskDeneme", bir deneme klasörü ve zamanlaması.
-    $keep = Get-Content $settings | Where-Object { $_ -notlike 'tidy.*' -and $_ -notlike 'rule=*' -and $_ -notlike 'folder=*' -and $_ -notlike 'auto*' }
+    $keep = Get-Content $settings -Encoding UTF8 | Where-Object { $_ -notlike 'tidy.*' -and $_ -notlike 'rule=*' -and $_ -notlike 'folder=*' -and $_ -notlike 'auto*' }
     $tmp = @($keep) + @('tidy.folders=false', 'tidy.shortcuts=false', 'auto.notify=true') +
            (@('images','documents','videos','music','archives','installers','code','other') | ForEach-Object { "tidy.skip=$_" }) +
            @("folder=$id|$custom", "auto=$id|days|1|03:00|3", 'rule=on|all||.tdtest|TidyDeskDeneme')
